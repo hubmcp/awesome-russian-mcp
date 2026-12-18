@@ -2,7 +2,7 @@
 
 Список MCP-серверов для российских сервисов: 1С, Ozon, Битрикс24, Tilda и других. Собран автоматически из GitHub и официального реестра MCP, полная версия с командами установки и конфигами — на [hubmcp.ru](https://hubmcp.ru).
 
-Данные на 2026-12-18: 1383 сервера для 134 сервисов, официальных — 19. Серверы в архиве не включены.
+Данные на 2026-12-18: 1384 сервера для 134 сервисов, официальных — 19. Серверы в архиве не включены.
 
 ## Категории
 
@@ -904,7 +904,7 @@
 - [telegram-api-mcp](https://github.com/timoncool/telegram-api-mcp) — Вызывает 185 методов Bot API и публикует сообщения до 32768 символов с таблицами и медиа (★ 40, [установка](https://hubmcp.ru/server/timoncool__telegram-api-mcp/))
 - [beeperbox](https://github.com/hamr0/beeperbox) — Читает и отправляет сообщения в чатах Beeper (★ 39, [установка](https://hubmcp.ru/server/hamr0__beeperbox/))
 - [telegram-agent-plugin](https://github.com/bchewy/telegram-agent-plugin) — Синхронизирует чаты в локальный кэш, ищет и агрегирует сообщения (★ 39, [установка](https://hubmcp.ru/server/bchewy__telegram-agent-plugin/))
-- …ещё 89 — [все серверы для Telegram](https://hubmcp.ru/mcp/telegram/)
+- …ещё 90 — [все серверы для Telegram](https://hubmcp.ru/mcp/telegram/)
 
 ### [Mail.ru (Почта, Облако)](https://hubmcp.ru/mcp/mail-ru/)
 
