@@ -248,7 +248,7 @@
 - [mcp-egrul](https://github.com/atomno-mcp/mcp-egrul) — Читает реквизиты российских компаний и ИП из открытых данных налоговой службы (★ 3, [установка](https://hubmcp.ru/server/atomno-mcp__mcp-egrul/))
 - [mcp-fns-calc](https://github.com/atomno-mcp/mcp-fns-calc) — Считает НДС, УСН, взносы ИП, НДФЛ, патент и пени без интернета (★ 2, [установка](https://hubmcp.ru/server/atomno-mcp__mcp-fns-calc/))
 - [nalog-agent](https://github.com/khawtech/nalog-agent) — Читает датчики и фото полей и даёт советы по поливу риса (★ 2, [установка](https://hubmcp.ru/server/khawtech__nalog-agent/))
-- [biziq-ai](https://github.com/biziq-ai/biziq-ai) — Russian company registry and counterparty risk data · Python SDK, CLI, MCP and agent skill · ЕГРЮЛ, ЕГРИП, проверка контрагентов (★ 1, [установка](https://hubmcp.ru/server/biziq-ai__biziq-ai/))
+- [biziq-ai](https://github.com/biziq-ai/biziq-ai) — Ищет компании по ИНН и проверяет риски контрагентов в реестре (★ 1, [установка](https://hubmcp.ru/server/biziq-ai__biziq-ai/))
 - [payforapi](https://github.com/saymon-agent/payforapi) — Проверяет данные компаний и отслеживает отправления Почты России (★ 1, [установка](https://hubmcp.ru/server/saymon-agent__payforapi/))
 - [ru-business-mcp](https://github.com/penmadebykisss/ru-business-mcp) — Проверяет контрагентов по ИНН и считает проценты за просрочку платежа (★ 1, [установка](https://hubmcp.ru/server/penmadebykisss__ru-business-mcp/))
 - [basic-fns-mcp](https://github.com/garland3/basic-fns-mcp) — Выполняет команды оболочки и управляет файлами в заданном корневом каталоге (★ 0, [установка](https://hubmcp.ru/server/garland3__basic-fns-mcp/))
@@ -268,7 +268,7 @@
 ### [ФССП](https://hubmcp.ru/mcp/fssp/)
 
 - [inn-check-ru](https://github.com/ilyautov/inn-check-ru) — Собирает досье компании по ИНН из открытых реестров (★ 9, [установка](https://hubmcp.ru/server/ilyautov__inn-check-ru/))
-- [clickfile-mcp](https://github.com/clickfileproject-source/clickfile-mcp) — Official remote MCP server for ClickFile.ru — verify Russian companies & sole proprietors (INN/OGRN, EGRUL, financials, FSSP, 20+ registrie… (★ 0, [установка](https://hubmcp.ru/server/clickfileproject-source__clickfile-mcp/))
+- [clickfile-mcp](https://github.com/clickfileproject-source/clickfile-mcp) — Ищет сведения о компаниях и ИП по ИНН в государственных реестрах (★ 0, [установка](https://hubmcp.ru/server/clickfileproject-source__clickfile-mcp/))
 - [mcp-fssp](https://github.com/atomno-mcp/mcp-fssp) — Проверяет исполнительные производства физлиц и компаний по базе данных (★ 0, [установка](https://hubmcp.ru/server/atomno-mcp__mcp-fssp/))
 - [newdb-mcp-server](https://github.com/newdb-api/newdb-mcp-server) — Проверяет граждан и компании по государственным реестрам России и СНГ (★ 0, [установка](https://hubmcp.ru/server/newdb-api__newdb-mcp-server/))
 
@@ -286,7 +286,7 @@
 ### [ФСТЭК (БДУ)](https://hubmcp.ru/mcp/fstec/)
 
 - [bdu-fstec-mcp](https://github.com/velvetway/bdu-fstec-mcp) — Ищет уязвимости в российской базе данных через SQLite FTS5 из зеркала (★ 8, [установка](https://hubmcp.ru/server/velvetway__bdu-fstec-mcp/))
-- [auditradar-mcp](https://github.com/compserver66/auditradar-mcp) — Official zero-dependency MCP server for AuditRadar — scan websites, vibe-coded apps, GitHub repos, and live CISA KEV / EPSS / FSTEC BDU thr… (★ 0, [установка](https://hubmcp.ru/server/compserver66__auditradar-mcp/))
+- [auditradar-mcp](https://github.com/compserver66/auditradar-mcp) — Проверяет сайты и репозитории на уязвимости в базах CISA KEV и EPSS (★ 0, [установка](https://hubmcp.ru/server/compserver66__auditradar-mcp/))
 - [fstec-mcp](https://github.com/0himera/fstec-mcp) — Ищет уязвимости по ключевым словам в локальном Excel-файле (★ 0, не обновляется, [установка](https://hubmcp.ru/server/0himera__fstec-mcp/))
 
 ### [Мой налог (НПД)](https://hubmcp.ru/mcp/moy-nalog/)
@@ -325,7 +325,7 @@
 ### [СДЭК](https://hubmcp.ru/mcp/cdek/)
 
 - [cdek-mcp](https://github.com/theYahia/cdek-mcp) — Рассчитывает стоимость доставки и отслеживает отправления по накладной (★ 1, [установка](https://hubmcp.ru/server/theyahia__cdek-mcp/))
-- [cdek-mcp](https://github.com/igor-sirotin/cdek-mcp) (★ 0, [установка](https://hubmcp.ru/server/igor-sirotin__cdek-mcp/))
+- [cdek-mcp](https://github.com/igor-sirotin/cdek-mcp) — Рассчитывает тарифы и отслеживает отправления через API доставки (★ 0, [установка](https://hubmcp.ru/server/igor-sirotin__cdek-mcp/))
 - [cdek-shopping-mcp](https://github.com/heahoh/cdek-shopping-mcp) — Читает каталог товаров, отзывы и рекомендации из storefront API (★ 0, [установка](https://hubmcp.ru/server/heahoh__cdek-shopping-mcp/))
 - [cdek-mcp](https://github.com/aryazansev/cdek-mcp) — Рассчитывает стоимость доставки и создаёт заказы через API (★ 0, не обновляется, [установка](https://hubmcp.ru/server/aryazansev__cdek-mcp/))
 - [mcp-server-cdek](https://github.com/dontsovcmc/mcp-server-cdek) — Создаёт и отслеживает заказы на доставку, скачивает этикетки и накладные (★ 0, не обновляется, [установка](https://hubmcp.ru/server/dontsovcmc__mcp-server-cdek/))
@@ -347,7 +347,7 @@
 
 ### [Островок](https://hubmcp.ru/mcp/ostrovok/)
 
-- [ostrovok](https://github.com/laughinme/ostrovok) — О!кно: поиск по 200 отелям Большого Сочи, геоаналитика и AI-агенты (★ 2, [установка](https://hubmcp.ru/server/laughinme__ostrovok/))
+- [ostrovok](https://github.com/laughinme/ostrovok) — Собирает факты об отелях Большого Сочи из OSM, рельефа и климата (★ 2, [установка](https://hubmcp.ru/server/laughinme__ostrovok/))
 
 ### [Яндекс Лавка](https://hubmcp.ru/mcp/yandex-lavka/)
 
@@ -448,7 +448,7 @@
 ### [Weeek](https://hubmcp.ru/mcp/weeek/)
 
 - [WEEEK (smart)](https://github.com/IlyaIvanchikov/weeek-mcp) — Создаёт задачи по именам вместо идентификаторов в одном вызове (★ 4, [установка](https://hubmcp.ru/server/ilyaivanchikov__weeek-mcp/))
-- [weeek-mcp-go](https://github.com/Gshot05/weeek-mcp-go) — Read-only MCP server for WEEEK in Go. Browse projects and tasks and calculate board and project summaries. (★ 3, [установка](https://hubmcp.ru/server/gshot05__weeek-mcp-go/))
+- [weeek-mcp-go](https://github.com/Gshot05/weeek-mcp-go) — Читает проекты, доски и задачи и считает сводки по доскам и проектам (★ 3, [установка](https://hubmcp.ru/server/gshot05__weeek-mcp-go/))
 - [weeek-mcp](https://github.com/adalekin/weeek-mcp) — Управляет задачами и документами базы знаний через API (★ 2, [установка](https://hubmcp.ru/server/adalekin__weeek-mcp/))
 - [weeek-mcp](https://github.com/MakarGlavanar/weeek-mcp) — Читает и изменяет задачи, доски, проекты и комментарии в трекере (★ 1, [установка](https://hubmcp.ru/server/makarglavanar__weeek-mcp/))
 - [mcp-weeek](https://github.com/sokoloff-rv/mcp-weeek) — Управляет задачами, досками и файлами в таск-менеджере (★ 0, [установка](https://hubmcp.ru/server/sokoloff-rv__mcp-weeek/))
@@ -542,7 +542,7 @@
 - [mcp-gateway](https://github.com/kvochkin-dev/mcp-gateway) — Отправляет запросы в российские языковые модели с резервным провайдером и обезличивает персональные данные (★ 1, [установка](https://hubmcp.ru/server/kvochkin-dev__mcp-gateway/))
 - [WrAPI](https://github.com/Szmelc-INC/WrAPI) — Запрашивает веб-чаты ИИ на реальных страницах через Chromium (★ 1, [установка](https://hubmcp.ru/server/szmelc-inc__wrapi/))
 - [c-remote-mcp](https://github.com/f158547f-coder/c-remote-mcp) — Official public docs, MCP manifest & SDK examples for c-remote — Sub-1 MB Zero-Relay P2P Remote Desktop + 1-Command MCP for AI Agents (Clau… (★ 0, [установка](https://hubmcp.ru/server/f158547f-coder__c-remote-mcp/))
-- [clickfile-mcp](https://github.com/clickfileproject-source/clickfile-mcp) — Official remote MCP server for ClickFile.ru — verify Russian companies & sole proprietors (INN/OGRN, EGRUL, financials, FSSP, 20+ registrie… (★ 0, [установка](https://hubmcp.ru/server/clickfileproject-source__clickfile-mcp/))
+- [clickfile-mcp](https://github.com/clickfileproject-source/clickfile-mcp) — Ищет сведения о компаниях и ИП по ИНН в государственных реестрах (★ 0, [установка](https://hubmcp.ru/server/clickfileproject-source__clickfile-mcp/))
 - [gigachat-image-mcp](https://github.com/spolperim-lab/gigachat-image-mcp) — Рисует картинки по текстовому описанию и сохраняет их в JPG (★ 0, [установка](https://hubmcp.ru/server/spolperim-lab__gigachat-image-mcp/))
 - [Gigachat_MCP_server](https://github.com/GavrSU/Gigachat_MCP_server) — Отправляет текстовые запросы и копирует изображения из generated_images/ (★ 0, [установка](https://hubmcp.ru/server/gavrsu__gigachat_mcp_server/))
 - [shag-math](https://github.com/RahimGulyamov/shag-math) — Шаг — математический тренажёр для ML/DS-собеседований с GigaChat и MCP (★ 0, [установка](https://hubmcp.ru/server/rahimgulyamov__shag-math/))
@@ -735,7 +735,7 @@
 - [Flowlu MCP by usefulapi](https://github.com/m190/usefulapi-mcp) — Ведёт сделки, аккаунты и задачи в CRM и учитывает время ([установка](https://hubmcp.ru/server/m190__usefulapi-mcp/))
 - [sendpulse-mcp](https://github.com/theYahia/sendpulse-mcp) — MCP server for SendPulse — email campaigns, mailing lists (Russia) (★ 0, [установка](https://hubmcp.ru/server/theyahia__sendpulse-mcp/))
 - [sendpulse-whatsapp-mcp](https://github.com/lieox/sendpulse-whatsapp-mcp) — MCP server for the SendPulse WhatsApp chatbot API: bots, contacts, chats, flows, templates and campaigns, with a read-only mode (★ 0, [установка](https://hubmcp.ru/server/lieox__sendpulse-whatsapp-mcp/))
-- [sendpulse-whatsapp-mcp](https://github.com/Sudo-psc/sendpulse-whatsapp-mcp) — SendPulse MCP Server - WhatsApp & SMS integration for Claude Desktop with 30+ tools for messaging, contacts, and automation (★ 2, не обновляется, [установка](https://hubmcp.ru/server/sudo-psc__sendpulse-whatsapp-mcp/))
+- [sendpulse-whatsapp-mcp](https://github.com/Sudo-psc/sendpulse-whatsapp-mcp) — Управляет рассылками и чатами в WhatsApp и через SMS (★ 2, не обновляется, [установка](https://hubmcp.ru/server/sudo-psc__sendpulse-whatsapp-mcp/))
 - [mcp-sendpulse](https://github.com/dshemendiuk/mcp-sendpulse) — MCP Server for SendPulse API (★ 0, не обновляется, [установка](https://hubmcp.ru/server/dshemendiuk__mcp-sendpulse/))
 
 ## Маркетплейсы и торговля
@@ -889,7 +889,7 @@
 
 ### [Кинопоиск](https://hubmcp.ru/mcp/kinopoisk/)
 
-- [kinopoisk-mcp](https://github.com/oblassov/kinopoisk-mcp) — Remote MCP server (Claude custom connector) for the Kinopoisk Unofficial API, on Cloudflare Workers (★ 1, [установка](https://hubmcp.ru/server/oblassov__kinopoisk-mcp/))
+- [kinopoisk-mcp](https://github.com/oblassov/kinopoisk-mcp) — Ищет фильмы и сериалы по названиям через неофициальный API (★ 1, [установка](https://hubmcp.ru/server/oblassov__kinopoisk-mcp/))
 - [mcp-where-to-watch](https://github.com/WarLikeLaux/mcp-where-to-watch) — Находит доступность фильмов и сериалов в российских стримингах по названию (★ 1, [установка](https://hubmcp.ru/server/warlikelaux__mcp-where-to-watch/))
 - [movie-metadata-mcp](https://github.com/wildcar/movie-metadata-mcp) — Собирает метаданные фильмов из TMDB, OMDb и poiskkino.dev (★ 0, [установка](https://hubmcp.ru/server/wildcar__movie-metadata-mcp/))
 - [kinopoisk-mcp](https://github.com/Lex74/kinopoisk-mcp) — Ищет фильмы и получает подборки по тематике из неофициального API (★ 0, не обновляется, [установка](https://hubmcp.ru/server/lex74__kinopoisk-mcp/))
@@ -1101,7 +1101,7 @@
 
 - [rnpmcp](https://github.com/proovcme/rnpmcp) — Читает параметры BIM-модели из открытого проекта через COM API (★ 8, [установка](https://hubmcp.ru/server/proovcme__rnpmcp/))
 - [MCP-Server](https://github.com/RG2BIM/MCP-Server) — Управляет элементами, чертежами и свойствами модели в локальном DLL-плагине (★ 2, [установка](https://hubmcp.ru/server/rg2bim__mcp-server/))
-- [Renga-mcp](https://github.com/kokoeva-elen/Renga-mcp) — MCP server for reading and editing Renga models (★ 2, [установка](https://hubmcp.ru/server/kokoeva-elen__renga-mcp/))
+- [Renga-mcp](https://github.com/kokoeva-elen/Renga-mcp) — Читает и редактирует открытую модель через COM API (★ 2, [установка](https://hubmcp.ru/server/kokoeva-elen__renga-mcp/))
 - [rnpmcp-fork-updated](https://github.com/igorderp/rnpmcp-fork-updated) — Читает BIM-модель и меняет параметры объектов через COM API (★ 1, [установка](https://hubmcp.ru/server/igorderp__rnpmcp-fork-updated/))
 - [Renga-MCP-Server](https://github.com/hvnshwt/Renga-MCP-Server) — Создаёт этажи, стены, колонны и инженерные системы в BIM-модели (★ 0, [установка](https://hubmcp.ru/server/hvnshwt__renga-mcp-server/))
 - [RengaMcpServer](https://github.com/XAPEK12/RengaMcpServer) — Управляет проектами и BIM-моделью через COM API (★ 1, не обновляется, [установка](https://hubmcp.ru/server/xapek12__rengamcpserver/))
@@ -1148,7 +1148,7 @@
 - [Диадок MCP (RU) — ЭДО, документы, контрагенты](https://github.com/ilyautov/diadoc-mcp-ru) — Ищет методы API словами и читает входящие документы из системы ЭДО (★ 5, [установка](https://hubmcp.ru/server/ilyautov__diadoc-mcp-ru/))
 - [elba-kontur-mcp](https://github.com/apo100l/elba-kontur-mcp) — Управляет организациями, счетами и документами по локальному протоколу stdio (★ 0, [установка](https://hubmcp.ru/server/apo100l__elba-kontur-mcp/))
 - [elba-mcp](https://github.com/igor-batrakov/elba-mcp) — Формирует счета, акты и УПД, выдаёт публичные ссылки с печатью и QR-оплатой (★ 0, [установка](https://hubmcp.ru/server/igor-batrakov__elba-mcp/))
-- [elba-mcp](https://github.com/geniok1980/elba-mcp) — MCP bridge to Kontur Elba Public API (★ 0, [установка](https://hubmcp.ru/server/geniok1980__elba-mcp/))
+- [elba-mcp](https://github.com/geniok1980/elba-mcp) — Управляет счетами, контрагентами и документами через Public API (★ 0, [установка](https://hubmcp.ru/server/geniok1980__elba-mcp/))
 - [kontur-elba-mcp](https://github.com/grebennikovxyz/kontur-elba-mcp) — Формирует PDF счета с платёжным QR по реквизитам из сообщения (★ 0, [установка](https://hubmcp.ru/server/grebennikovxyz__kontur-elba-mcp/))
 - [ktalk-mcp](https://github.com/BuDum-Tss/ktalk-mcp) — Читает записи, транскрипты и саммари встреч из ktalk.ru (★ 0, [установка](https://hubmcp.ru/server/budum-tss__ktalk-mcp/))
 
@@ -1173,7 +1173,7 @@
 - [СБИС (Saby) MCP (RU) — документы, подпись, ЭДО](https://github.com/ilyautov/sbis-mcp-ru) — Управляет документами, подписью и этапами через API (★ 7, [установка](https://hubmcp.ru/server/ilyautov__sbis-mcp-ru/))
 - [business-mcp-ru](https://github.com/ilyautov/business-mcp-ru) — Ведёт каталог методов четырёх российских деловых API и вызывает их по запросу (★ 2, [установка](https://hubmcp.ru/server/ilyautov__business-mcp-ru/))
 - [ru-companies-mcp](https://github.com/glalker/ru-companies-mcp) — Ищет компании по категориям и регионам в каталоге, читает их отчётность и вакансии (★ 0, [установка](https://hubmcp.ru/server/glalker__ru-companies-mcp/))
-- [saby-mcp](https://github.com/YaleRU/saby-mcp) — Read-only MCP server for Saby tasks (★ 0, [установка](https://hubmcp.ru/server/yaleru__saby-mcp/))
+- [saby-mcp](https://github.com/YaleRU/saby-mcp) — Читает задачи, диалоги и события календаря сотрудника из онлайн-кабинета (★ 0, [установка](https://hubmcp.ru/server/yaleru__saby-mcp/))
 - [saby-mcp-ro](https://github.com/thefreejr/saby-mcp-ro) — Читает документы, задачи, контрагентов, организации и сертификаты по API (★ 0, [установка](https://hubmcp.ru/server/thefreejr__saby-mcp-ro/))
 - [saby-sbis-mcp](https://github.com/grebennikovxyz/saby-sbis-mcp) — Возвращает документы, остатки и статусы отчётов из кабинета организации (★ 0, [установка](https://hubmcp.ru/server/grebennikovxyz__saby-sbis-mcp/))
 - [sbis-mcp](https://github.com/pyrfor/sbis-mcp) — Читает юридически значимые документы и контрагентов через JSON-RPC API (★ 0, [установка](https://hubmcp.ru/server/pyrfor__sbis-mcp/))
