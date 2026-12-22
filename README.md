@@ -2,7 +2,7 @@
 
 Список MCP-серверов для российских сервисов: 1С, Ozon, Битрикс24, Tilda и других. Собран автоматически из GitHub и официального реестра MCP, полная версия с командами установки и конфигами — на [hubmcp.ru](https://hubmcp.ru).
 
-Данные на 2026-12-22: 1249 серверов для 143 сервисов, официальных — 40. Серверы в архиве и без описания возможностей не включены.
+Данные на 2026-12-22: 1243 сервера для 144 сервисов, официальных — 41. Серверы в архиве и без описания возможностей не включены.
 
 ## Категории
 
@@ -51,7 +51,7 @@
 
 ### [RetailCRM (Simla)](https://hubmcp.ru/mcp/retailcrm/)
 
-- [mcp-plugin](https://github.com/retailcrm/mcp-plugin) · **официальный** — Выполняет GraphQL-запросы к данным через удалённый endpoint (★ 4, [установка](https://hubmcp.ru/server/retailcrm__mcp-plugin/))
+- [mcp-plugin](https://github.com/retailcrm/mcp-plugin) · **официальный** — Ищет и проверяет GraphQL-документы в CRM (★ 4, [установка](https://hubmcp.ru/server/retailcrm__mcp-plugin/))
 - [retailcrm-mcp](https://github.com/theYahia/retailcrm-mcp) — Читает заказы, клиентов и товары интернет-магазина через API v5 (★ 2, [установка](https://hubmcp.ru/server/theyahia__retailcrm-mcp/))
 - [machine-bridge](https://github.com/kurzemnek/machine-bridge) — Читает обезличенные аналитические данные из локальной базы SQLite (★ 0, [установка](https://hubmcp.ru/server/kurzemnek__machine-bridge/))
 - [retailcrm-mcp](https://github.com/veterinar/retailcrm-mcp) — Управляет заказами, клиентами и товарами в CRM-системе через API (★ 0, [установка](https://hubmcp.ru/server/veterinar__retailcrm-mcp/))
@@ -153,8 +153,8 @@
 
 - [mcp-server](https://github.com/finmap-org/mcp-server) — Читает исторические данные котировок с фондовых бирж (★ 15, [установка](https://hubmcp.ru/server/finmap-org__mcp-server/))
 - [market-mcp](https://github.com/konstantinmk/market-mcp) — Читает рыночные данные и данные счёта из внешних API (★ 0, [установка](https://hubmcp.ru/server/konstantinmk__market-mcp/))
-- [mcp-moex](https://github.com/DED-Zlodey/mcp-moex) — Читает котировки акций, облигаций и валют из открытого API ISS (★ 0, [установка](https://hubmcp.ru/server/ded-zlodey__mcp-moex/))
 - [mcp-moex](https://github.com/AlekseyOsikov/mcp-moex) — Читает котировки и историю бумаг, считает метрики и сравнивает (★ 0, [установка](https://hubmcp.ru/server/alekseyosikov__mcp-moex/))
+- [mcp-moex](https://github.com/DED-Zlodey/mcp-moex) — Читает котировки акций, облигаций и валют из открытого API ISS (★ 0, [установка](https://hubmcp.ru/server/ded-zlodey__mcp-moex/))
 - [MOEX-Agent-MCP](https://github.com/trustmycode/MOEX-Agent-MCP) — Читает котировки и считает риск портфеля из биржевых данных (★ 0, [установка](https://hubmcp.ru/server/trustmycode__moex-agent-mcp/))
 - [moex-analytics-mcp](https://github.com/spvl1042-max/moex-analytics-mcp) — Читает котировки и историю торгов с официальной платформы ISS (★ 0, [установка](https://hubmcp.ru/server/spvl1042-max__moex-analytics-mcp/))
 - [moex-mcp](https://github.com/aokhonchenko/moex-mcp) — Возвращает котировки, свечи и фундаментальные данные по тикерам (★ 0, [установка](https://hubmcp.ru/server/aokhonchenko__moex-mcp/))
@@ -227,6 +227,7 @@
 - [mcp-zakupki](https://github.com/atomno-mcp/mcp-zakupki) — Ищет тендеры на zakupki.gov.ru по словам и реестровым номерам (★ 7, [установка](https://hubmcp.ru/server/atomno-mcp__mcp-zakupki/))
 - [tender-pomoshnik](https://github.com/kozhevnikovai/tender-pomoshnik) — Разбирает тендерную документацию и извещения по номеру из ЕИС (★ 1, [установка](https://hubmcp.ru/server/kozhevnikovai__tender-pomoshnik/))
 - [Krasoft Russian Public Procurement](https://hubmcp.ru/server/ru-krasoft__zakupki/) — Ищет тендеры, контракты и рыночные данные по 44-FZ и 223-FZ ([установка](https://hubmcp.ru/server/ru-krasoft__zakupki/))
+- [tendik-mcp](https://github.com/maxyotka/tendik-mcp) — Ищет российские закупки по товарам и регионам в Тенике (★ 0, [установка](https://hubmcp.ru/server/maxyotka__tendik-mcp/))
 - [zakupki-mcp](https://github.com/viscontiflint02-creator/zakupki-mcp) — Подбирает коды ОКПД2 для позиций «В работе» из Google-таблицы (★ 0, [установка](https://hubmcp.ru/server/viscontiflint02-creator__zakupki-mcp/))
 - [tender-mcp](https://github.com/makarovartyom/tender-mcp) — Парсит XML-извещения и рассчитывает маржинальность закупок (★ 0, не обновляется, [установка](https://hubmcp.ru/server/makarovartyom__tender-mcp/))
 
@@ -325,6 +326,7 @@
 
 - [construction-maps-mcp](https://github.com/alexgrebeshok-coder/construction-maps-mcp) — Анализирует земельные участки по кадастровым данным и картам (★ 4, [установка](https://hubmcp.ru/server/alexgrebeshok-coder__construction-maps-mcp/))
 - [data-sniper-mcp](https://github.com/data-sniper-llc/data-sniper-mcp) — Собирает лиды и контакты из картографических сервисов по ключевым словам (★ 0, [установка](https://hubmcp.ru/server/data-sniper-llc__data-sniper-mcp/))
+- [moscow-transport-mcp](https://github.com/zavorateam/moscow-transport-mcp) — Собирает данные о транспорте Москвы и Подмосковья из трёх источников (★ 0, [установка](https://hubmcp.ru/server/zavorateam__moscow-transport-mcp/))
 - [yandex-maps-mcp](https://github.com/peschinskiy/yandex-maps-mcp) — Переводит адреса в координаты и координаты в адреса, рисует карту через API (★ 20, не обновляется, [установка](https://hubmcp.ru/server/peschinskiy__yandex-maps-mcp/))
 
 ### [2ГИС](https://hubmcp.ru/mcp/2gis/)
@@ -357,7 +359,6 @@
 ### [Почта России](https://hubmcp.ru/mcp/pochta/)
 
 - [pochta-russia-mcp](https://github.com/theYahia/pochta-russia-mcp) — Отслеживает отправления и рассчитывает сроки доставки по трек-номеру и индексам (★ 1, [установка](https://hubmcp.ru/server/theyahia__pochta-russia-mcp/))
-- [Ya.Pochta-ChatGPT](https://github.com/iDesden/Ya.Pochta-ChatGPT) — Ищет письма и управляет папками в почтовом ящике через ChatGPT (★ 0, [установка](https://hubmcp.ru/server/idesden__ya-pochta-chatgpt/))
 
 ### [Островок](https://hubmcp.ru/mcp/ostrovok/)
 
@@ -381,7 +382,6 @@
 
 - [yandex-weather-mcp](https://github.com/aleks-yustas/yandex-weather-mcp) — Получает прогноз и текущие метеоусловия по координатам из внешнего API (★ 0, [установка](https://hubmcp.ru/server/aleks-yustas__yandex-weather-mcp/))
 - [mcp-yandex-weather](https://github.com/ivanscm/mcp-yandex-weather) — Читает температуру, ощущаемую температуру и ветер из SmartHome API (★ 3, не обновляется, [установка](https://hubmcp.ru/server/ivanscm__mcp-yandex-weather/))
-- [yandex-weather-mcp](https://github.com/evgenyishuvaev/yandex-weather-mcp) — Возвращает текущую дату и время, создаёт и помечает задания в SQLite базе (★ 0, не обновляется, [установка](https://hubmcp.ru/server/evgenyishuvaev__yandex-weather-mcp/))
 
 ## Задачи, HR и обучение
 
@@ -411,7 +411,7 @@
 - [mcp_yougile](https://github.com/AlekMel/mcp_yougile) — Управляет проектами, досками и задачами в трекере задач (★ 0, [установка](https://hubmcp.ru/server/alekmel__mcp_yougile/))
 - [yougile-mcp](https://github.com/notequal21/yougile-mcp) — Читает и редактирует задачи, чаты, стикеры и вебхуки через REST API v2 (★ 0, [установка](https://hubmcp.ru/server/notequal21__yougile-mcp/))
 - [yougile-mcp](https://github.com/skiddgoddamn/yougile-mcp) — Управляет задачами и читает обсуждения в чатах (★ 0, [установка](https://hubmcp.ru/server/skiddgoddamn__yougile-mcp/))
-- …ещё 14 — [все серверы для YouGile](https://hubmcp.ru/mcp/yougile/)
+- …ещё 13 — [все серверы для YouGile](https://hubmcp.ru/mcp/yougile/)
 
 ### [Яндекс Трекер](https://hubmcp.ru/mcp/yandex-tracker/)
 
@@ -521,11 +521,12 @@
 ### [Алиса (Яндекс)](https://hubmcp.ru/mcp/alice/)
 
 - [mctl-alice](https://github.com/mctlhq/mctl-alice) — Управляет колонками и устройствами дома через официальный API (★ 3, [установка](https://hubmcp.ru/server/mctlhq__mctl-alice/))
+- [alice_mcp](https://github.com/andrewkopylev/alice_mcp) — Регулирует громкость, ставит музыку на паузу и озвучивает фразы на колонке (★ 0, [установка](https://hubmcp.ru/server/andrewkopylev__alice_mcp/))
 
 ### [YandexGPT / Yandex AI Studio](https://hubmcp.ru/mcp/yandexgpt/)
 
 - [mcp-servers](https://github.com/yandex-ai-studio/mcp-servers) · **официальный** — Содержит извлечённые пакеты и общие скрипты развёртывания (★ 1, [установка](https://hubmcp.ru/server/yandex-ai-studio__mcp-servers/))
-- [YaAll](https://github.com/theYahia/YaAll) — Читает отчёты и счётчики, ведёт статистику запросов, распознаёт и синтезирует речь в одном репозитории (★ 22, [установка](https://hubmcp.ru/server/theyahia__yaall/))
+- [YaAll](https://github.com/theYahia/YaAll) — Собирает статистику поисковых запросов и управляет задачами из единого репозитория (★ 22, [установка](https://hubmcp.ru/server/theyahia__yaall/))
 - [ha-smartchain](https://github.com/dzerik/ha-smartchain) — Ведёт LLM-диалоги и управляет устройствами в Home Assistant (★ 2, [установка](https://hubmcp.ru/server/dzerik__ha-smartchain/))
 - [mcp-gateway](https://github.com/kvochkin-dev/mcp-gateway) — Отправляет запросы в российские языковые модели с резервным провайдером и обезличивает персональные данные (★ 1, [установка](https://hubmcp.ru/server/kvochkin-dev__mcp-gateway/))
 - [c-remote-mcp](https://github.com/f158547f-coder/c-remote-mcp) — Управляет удалённым рабочим столом и выполняет команды через прямое P2P-соединение (★ 0, [установка](https://hubmcp.ru/server/f158547f-coder__c-remote-mcp/))
@@ -573,7 +574,7 @@
 
 ### [Yandex SpeechKit](https://hubmcp.ru/mcp/speechkit/)
 
-- [YaAll](https://github.com/theYahia/YaAll) — Читает отчёты и счётчики, ведёт статистику запросов, распознаёт и синтезирует речь в одном репозитории (★ 22, [установка](https://hubmcp.ru/server/theyahia__yaall/))
+- [YaAll](https://github.com/theYahia/YaAll) — Собирает статистику поисковых запросов и управляет задачами из единого репозитория (★ 22, [установка](https://hubmcp.ru/server/theyahia__yaall/))
 - [voice-mcp-speechkit](https://github.com/vladimirsave/voice-mcp-speechkit) — Распознаёт речь с микрофона и произносит ответы вслух на русском (★ 0, [установка](https://hubmcp.ru/server/vladimirsave__voice-mcp-speechkit/))
 - [yandex-ai-studio-mcp-server](https://github.com/rusnetru/yandex-ai-studio-mcp-server) — Управляет AI-агентами и создаёт сделки в CRM-системах (★ 0, [установка](https://hubmcp.ru/server/rusnetru__yandex-ai-studio-mcp-server/))
 - [openclaw-tools-collection](https://github.com/minakovai/openclaw-tools-collection) — Генерирует изображения, ищет в Яндексе, распознаёт речь и текст для OpenClaw (★ 2, не обновляется, [установка](https://hubmcp.ru/server/minakovai__openclaw-tools-collection/))
@@ -595,7 +596,7 @@
 - [yandex-station-mcp](https://github.com/ilodezis/yandex-station-mcp) — Управляет рутованной умной колонкой по локальной сети через SSH (★ 2, [установка](https://hubmcp.ru/server/ilodezis__yandex-station-mcp/))
 - [Apify-Yandex-Reverse-Image-Search-API](https://github.com/johnisanerd/Apify-Yandex-Reverse-Image-Search-API) — Находит копии картинки и визуально похожие изображения по URL (★ 1, [установка](https://hubmcp.ru/server/johnisanerd__apify-yandex-reverse-image-search-api/))
 - [indexnow-mcp](https://github.com/cyber-kani/indexnow-mcp) — Отправляет URL в поисковые системы при изменении контента (★ 1, [установка](https://hubmcp.ru/server/cyber-kani__indexnow-mcp/))
-- …ещё 37 — [все серверы для Яндекс](https://hubmcp.ru/mcp/yandex/)
+- …ещё 30 — [все серверы для Яндекс](https://hubmcp.ru/mcp/yandex/)
 
 ## Маркетинг, реклама и аналитика
 
@@ -604,14 +605,14 @@
 - [Yandex Tools MCP](https://github.com/seyka-ai/yandex-tools-mcp) — Возвращает сводки по визитам, источникам, географии и отказам посетителей (★ 76, [установка](https://hubmcp.ru/server/seyka-ai__yandex-tools-mcp/))
 - [yandex-ads-mcp](https://github.com/Yurich-ru/yandex-ads-mcp) — Управляет рекламными кампаниями, сегментами и аналитикой через API (★ 58, [установка](https://hubmcp.ru/server/yurich-ru__yandex-ads-mcp/))
 - [Yandex Direct MCP](https://github.com/stufently/yandex-mcp) — Управляет ставками и отчётами рекламы, читает трафик, запросы и диагностику сайтов (★ 24, [установка](https://hubmcp.ru/server/stufently__yandex-mcp/))
-- [YaAll](https://github.com/theYahia/YaAll) — Читает отчёты и счётчики, ведёт статистику запросов, распознаёт и синтезирует речь в одном репозитории (★ 22, [установка](https://hubmcp.ru/server/theyahia__yaall/))
+- [YaAll](https://github.com/theYahia/YaAll) — Собирает статистику поисковых запросов и управляет задачами из единого репозитория (★ 22, [установка](https://hubmcp.ru/server/theyahia__yaall/))
 - [direct-mcp-ai-project](https://github.com/awaik/direct-mcp-ai-project) — Читает кампании, статистику и сообщения из подключённых площадок и выгружает отчёты в таблицы (★ 20, [установка](https://hubmcp.ru/server/awaik__direct-mcp-ai-project/))
 - [Yandex Direct MCP](https://github.com/askads/mcp-yandex-direct) — Управляет кампаниями, объявлениями и ставками в рекламном кабинете (★ 15, [установка](https://hubmcp.ru/server/askads__mcp-yandex-direct/))
 - [yandex-direct-mcp-plugin](https://github.com/axisrow/yandex-direct-mcp-plugin) — Управляет кампаниями, ставками и отчётами в рекламном кабинете (★ 14, [установка](https://hubmcp.ru/server/axisrow__yandex-direct-mcp-plugin/))
-- [ohmy-seo](https://github.com/VKirill/ohmy-seo) — Создаёт теги, триггеры и переменные в контейнерах GTM (★ 13, [установка](https://hubmcp.ru/server/vkirill__ohmy-seo/))
+- [ohmy-seo](https://github.com/VKirill/ohmy-seo) — Управляет тегами и версиями контейнеров Google Tag Manager (★ 13, [установка](https://hubmcp.ru/server/vkirill__ohmy-seo/))
 - [yandex-direct-metrica-mcp](https://github.com/georgy-agaev/yandex-direct-metrica-mcp) — Управляет рекламными кампаниями и выгружает статистику из API (★ 9, [установка](https://hubmcp.ru/server/georgy-agaev__yandex-direct-metrica-mcp/))
 - [marketscore-direct-mcp](https://github.com/marketscore/marketscore-direct-mcp) — Управляет рекламными кампаниями и аналитикой из диалогового интерфейса (★ 4, [установка](https://hubmcp.ru/server/marketscore__marketscore-direct-mcp/))
-- …ещё 38 — [все серверы для Яндекс Директ](https://hubmcp.ru/mcp/yandex-direct/)
+- …ещё 39 — [все серверы для Яндекс Директ](https://hubmcp.ru/mcp/yandex-direct/)
 
 ### [Яндекс Метрика](https://hubmcp.ru/mcp/yandex-metrika/)
 
@@ -619,20 +620,20 @@
 - [Yandex Tools MCP](https://github.com/seyka-ai/yandex-tools-mcp) — Возвращает сводки по визитам, источникам, географии и отказам посетителей (★ 76, [установка](https://hubmcp.ru/server/seyka-ai__yandex-tools-mcp/))
 - [yandex-ads-mcp](https://github.com/Yurich-ru/yandex-ads-mcp) — Управляет рекламными кампаниями, сегментами и аналитикой через API (★ 58, [установка](https://hubmcp.ru/server/yurich-ru__yandex-ads-mcp/))
 - [Yandex Direct MCP](https://github.com/stufently/yandex-mcp) — Управляет ставками и отчётами рекламы, читает трафик, запросы и диагностику сайтов (★ 24, [установка](https://hubmcp.ru/server/stufently__yandex-mcp/))
-- [YaAll](https://github.com/theYahia/YaAll) — Читает отчёты и счётчики, ведёт статистику запросов, распознаёт и синтезирует речь в одном репозитории (★ 22, [установка](https://hubmcp.ru/server/theyahia__yaall/))
+- [YaAll](https://github.com/theYahia/YaAll) — Собирает статистику поисковых запросов и управляет задачами из единого репозитория (★ 22, [установка](https://hubmcp.ru/server/theyahia__yaall/))
 - [direct-mcp-ai-project](https://github.com/awaik/direct-mcp-ai-project) — Читает кампании, статистику и сообщения из подключённых площадок и выгружает отчёты в таблицы (★ 20, [установка](https://hubmcp.ru/server/awaik__direct-mcp-ai-project/))
 - [yandex-metrica-mcp](https://github.com/BoxLab-Ltd/yandex-metrica-mcp) — Запрашивает отчёты и выгружает несэмплированные данные веб-аналитики (★ 19, [установка](https://hubmcp.ru/server/boxlab-ltd__yandex-metrica-mcp/))
+- [ohmy-seo](https://github.com/VKirill/ohmy-seo) — Управляет тегами и версиями контейнеров Google Tag Manager (★ 13, [установка](https://hubmcp.ru/server/vkirill__ohmy-seo/))
 - [SEO Tools: Yandex.Metrica](https://github.com/antohins/seo-tools-mcp) — Собирает частотность, динамику, региональные данные поиска и отчёты веб-аналитики (★ 11, [установка](https://hubmcp.ru/server/antohins__seo-tools-mcp/))
 - [Yandex Metrica MCP](https://github.com/askads/mcp-yandex-metrica) — Запрашивает трафик, источники и конверсии из API веб-аналитики (★ 11, [установка](https://hubmcp.ru/server/askads__mcp-yandex-metrica/))
-- [app_metrica_mcp](https://github.com/pavellunev/app_metrica_mcp) — Читает отчёты, воронки и сырые логи из аккаунта приложения, создаёт дашборды и сегменты (★ 9, [установка](https://hubmcp.ru/server/pavellunev__app_metrica_mcp/))
-- …ещё 32 — [все серверы для Яндекс Метрика](https://hubmcp.ru/mcp/yandex-metrika/)
+- …ещё 34 — [все серверы для Яндекс Метрика](https://hubmcp.ru/mcp/yandex-metrika/)
 
 ### [Яндекс Вордстат](https://hubmcp.ru/mcp/wordstat/)
 
 - [Yandex Tools MCP](https://github.com/seyka-ai/yandex-tools-mcp) — Возвращает сводки по визитам, источникам, географии и отказам посетителей (★ 76, [установка](https://hubmcp.ru/server/seyka-ai__yandex-tools-mcp/))
 - [yandex-ads-mcp](https://github.com/Yurich-ru/yandex-ads-mcp) — Управляет рекламными кампаниями, сегментами и аналитикой через API (★ 58, [установка](https://hubmcp.ru/server/yurich-ru__yandex-ads-mcp/))
 - [Yandex Direct MCP](https://github.com/stufently/yandex-mcp) — Управляет ставками и отчётами рекламы, читает трафик, запросы и диагностику сайтов (★ 24, [установка](https://hubmcp.ru/server/stufently__yandex-mcp/))
-- [YaAll](https://github.com/theYahia/YaAll) — Читает отчёты и счётчики, ведёт статистику запросов, распознаёт и синтезирует речь в одном репозитории (★ 22, [установка](https://hubmcp.ru/server/theyahia__yaall/))
+- [YaAll](https://github.com/theYahia/YaAll) — Собирает статистику поисковых запросов и управляет задачами из единого репозитория (★ 22, [установка](https://hubmcp.ru/server/theyahia__yaall/))
 - [direct-mcp-ai-project](https://github.com/awaik/direct-mcp-ai-project) — Читает кампании, статистику и сообщения из подключённых площадок и выгружает отчёты в таблицы (★ 20, [установка](https://hubmcp.ru/server/awaik__direct-mcp-ai-project/))
 - [Yandex Wordstat MCP](https://github.com/askads/mcp-yandex-wordstat) — Читает частотность, сезонность и географию поисковых запросов из облачного API (★ 14, [установка](https://hubmcp.ru/server/askads__mcp-yandex-wordstat/))
 - [SEO Tools: Yandex.Metrica](https://github.com/antohins/seo-tools-mcp) — Собирает частотность, динамику, региональные данные поиска и отчёты веб-аналитики (★ 11, [установка](https://hubmcp.ru/server/antohins__seo-tools-mcp/))
@@ -650,15 +651,15 @@
 
 - [Yandex Tools MCP](https://github.com/seyka-ai/yandex-tools-mcp) — Возвращает сводки по визитам, источникам, географии и отказам посетителей (★ 76, [установка](https://hubmcp.ru/server/seyka-ai__yandex-tools-mcp/))
 - [Yandex Direct MCP](https://github.com/stufently/yandex-mcp) — Управляет ставками и отчётами рекламы, читает трафик, запросы и диагностику сайтов (★ 24, [установка](https://hubmcp.ru/server/stufently__yandex-mcp/))
+- [YaAll](https://github.com/theYahia/YaAll) — Собирает статистику поисковых запросов и управляет задачами из единого репозитория (★ 22, [установка](https://hubmcp.ru/server/theyahia__yaall/))
 - [direct-mcp-ai-project](https://github.com/awaik/direct-mcp-ai-project) — Читает кампании, статистику и сообщения из подключённых площадок и выгружает отчёты в таблицы (★ 20, [установка](https://hubmcp.ru/server/awaik__direct-mcp-ai-project/))
+- [ohmy-seo](https://github.com/VKirill/ohmy-seo) — Управляет тегами и версиями контейнеров Google Tag Manager (★ 13, [установка](https://hubmcp.ru/server/vkirill__ohmy-seo/))
 - [Yandex-webmaster-mcp-server](https://github.com/weselow/Yandex-webmaster-mcp-server) — Управляет хостами, картами сайтов, индексацией и поисковыми запросами через API v4 (★ 9, [установка](https://hubmcp.ru/server/weselow__yandex-webmaster-mcp-server/))
 - [yandex-webmaster-mcp](https://github.com/theYahia/yandex-webmaster-mcp) — Управляет индексацией сайтов и отправляет URL на переобход через API (★ 6, [установка](https://hubmcp.ru/server/theyahia__yandex-webmaster-mcp/))
 - [lv24-seo-optimizer](https://github.com/LevapVeeskela/lv24-seo-optimizer) — Собирает поисковую аналитику и краулинг в локальную историю и формирует еженедельные отчёты (★ 5, [установка](https://hubmcp.ru/server/levapveeskela__lv24-seo-optimizer/))
 - [Yandex Analytics](https://github.com/nozikov/yandex-mcp) — Читает веб-аналитику, поисковые запросы и статистику рекламы из API (★ 4, [установка](https://hubmcp.ru/server/nozikov__yandex-mcp/))
 - [yandex-webmaster-mcp](https://github.com/BoxLab-Ltd/yandex-webmaster-mcp) — Читает статистику обхода, поисковые запросы и диагностику сайта (★ 4, [установка](https://hubmcp.ru/server/boxlab-ltd__yandex-webmaster-mcp/))
-- [yandex-marketing-mcp](https://github.com/skiddgoddamn/yandex-marketing-mcp) — Управляет рекламными кампаниями, аналитикой и поисковыми запросами из AI-ассистента (★ 3, [установка](https://hubmcp.ru/server/skiddgoddamn__yandex-marketing-mcp/))
-- [yandex-mcp](https://github.com/zai-one/yandex-mcp) — Читает кампании, счётчики и спрос из шести API групп в одном процессе (★ 3, [установка](https://hubmcp.ru/server/zai-one__yandex-mcp/))
-- …ещё 15 — [все серверы для Яндекс Вебмастер](https://hubmcp.ru/mcp/yandex-webmaster/)
+- …ещё 17 — [все серверы для Яндекс Вебмастер](https://hubmcp.ru/mcp/yandex-webmaster/)
 
 ### [Unisender](https://hubmcp.ru/mcp/unisender/)
 
@@ -754,6 +755,11 @@
 - [sendpulse-whatsapp-mcp](https://github.com/Sudo-psc/sendpulse-whatsapp-mcp) — Управляет рассылками и чатами в WhatsApp и через SMS (★ 2, не обновляется, [установка](https://hubmcp.ru/server/sudo-psc__sendpulse-whatsapp-mcp/))
 - [mcp-sendpulse](https://github.com/dshemendiuk/mcp-sendpulse) — Управляет чат-ботами и отправляет сообщения через API (★ 0, не обновляется, [установка](https://hubmcp.ru/server/dshemendiuk__mcp-sendpulse/))
 
+### [RevRoute](https://hubmcp.ru/mcp/revroute/)
+
+- [RevRoute MCP](https://hubmcp.ru/server/revroute__revroute-mcp/) · **официальный** — Готовит партнёрскую программу, создаёт реферальные ссылки, показывает начисления ([установка](https://hubmcp.ru/server/revroute__revroute-mcp/))
+- [revroute-mcp](https://github.com/IndiFox/revroute-mcp) — Управляет короткими ссылками, доменами и партнёрской программой в рабочем пространстве (★ 0, не обновляется, [установка](https://hubmcp.ru/server/indifox__revroute-mcp/))
+
 ## Маркетплейсы и торговля
 
 ### [Tilda](https://hubmcp.ru/mcp/tilda/)
@@ -804,7 +810,7 @@
 - [avito-mcp-plugin](https://github.com/evgenygurin/avito-mcp-plugin) — Собирает новые и подешевевшие объявления из каталога (★ 10, [установка](https://hubmcp.ru/server/evgenygurin__avito-mcp-plugin/))
 - [avito-mcp-server](https://github.com/foorsee/avito-mcp-server) — Ищет объявления, получает карточки товаров и ведёт переписку в чатах (★ 8, [установка](https://hubmcp.ru/server/foorsee__avito-mcp-server/))
 - [avito-personal-mcp](https://github.com/AlexButiev/avito-personal-mcp) — Ищет объявления и читает историю сообщений через авторизованную сессию браузера (★ 5, [установка](https://hubmcp.ru/server/alexbutiev__avito-personal-mcp/))
-- …ещё 22 — [все серверы для Авито](https://hubmcp.ru/mcp/avito/)
+- …ещё 24 — [все серверы для Авито](https://hubmcp.ru/mcp/avito/)
 
 ### [Wildberries](https://hubmcp.ru/mcp/wildberries/)
 
@@ -817,8 +823,8 @@
 - [yzel](https://github.com/Aiyo28/yzel) — Связывает AI-ассистента с учётными системами через OData и REST API (★ 9, [установка](https://hubmcp.ru/server/aiyo28__yzel/))
 - [wb-mcp-server](https://github.com/dmitriykosik74-rgb/wb-mcp-server) — Читает рекламные кампании, остатки, заказы и отзывы продавца (★ 6, [установка](https://hubmcp.ru/server/dmitriykosik74-rgb__wb-mcp-server/))
 - [Wildberries MCP (RU)](https://github.com/ilyautov/wildberries-mcp-ru) — Читает продажи, остатки, карточки и отчёты из API продавца (★ 5, [установка](https://hubmcp.ru/server/ilyautov__wildberries-mcp-ru/))
-- [WBMCP](https://github.com/saravanaspar/WBMCP) — Отправляет сообщения и управляет каталогами через WhatsApp Business Cloud API (★ 3, [установка](https://hubmcp.ru/server/saravanaspar__wbmcp/))
-- …ещё 48 — [все серверы для Wildberries](https://hubmcp.ru/mcp/wildberries/)
+- [marketplaces-mcp-ru](https://github.com/alexpmtk-afk/marketplaces-mcp-ru) — Читает продажи, остатки, цены и отзывы из Seller API без браузера (★ 1, [установка](https://hubmcp.ru/server/alexpmtk-afk__marketplaces-mcp-ru/))
+- …ещё 43 — [все серверы для Wildberries](https://hubmcp.ru/mcp/wildberries/)
 
 ### [Пятёрочка / X5](https://hubmcp.ru/mcp/pyaterochka/)
 
@@ -829,7 +835,7 @@
 ### [MPStats](https://hubmcp.ru/mcp/mpstats/)
 
 - [MPStats MCP](https://hubmcp.ru/server/mpstats__mpstats-mcp/) · **официальный** — Отвечает по данным Wildberries и Ozon: товары, ниши, бренды, конкуренты, кабинет WB ([установка](https://hubmcp.ru/server/mpstats__mpstats-mcp/))
-- [mpstats-mcp](https://github.com/snsudak/mpstats-mcp) — Запрашивает отчёты по категориям, брендам и продавцам через API (★ 0, [установка](https://hubmcp.ru/server/snsudak__mpstats-mcp/))
+- [mpstats-mcp](https://github.com/snsudak/mpstats-mcp) — Читает товары, категории, бренды и прогнозы из API аналитики (★ 0, [установка](https://hubmcp.ru/server/snsudak__mpstats-mcp/))
 - [mpstats-mcp](https://github.com/ebceu4/mpstats-mcp) — Читает аналитику категорий, товаров и продаж Wildberries и Ozon (★ 0, не обновляется, [установка](https://hubmcp.ru/server/ebceu4__mpstats-mcp/))
 
 ### [Циан](https://hubmcp.ru/mcp/cian/)
@@ -839,7 +845,7 @@
 ### [Lamoda](https://hubmcp.ru/mcp/lamoda/)
 
 - [lamoda-mcp](https://github.com/KovVlad/lamoda-mcp) — Ищет товары, читает карточки и отзывы, управляет корзиной и избранным аккаунта на этом компьютере (★ 0, [установка](https://hubmcp.ru/server/kovvlad__lamoda-mcp/))
-- [marketplace-search](https://github.com/Entwerfer/marketplace-search) — Ищет товары и собирает визуальные подборки на торговых площадках (★ 0, [установка](https://hubmcp.ru/server/entwerfer__marketplace-search/))
+- [marketplace-search](https://github.com/Entwerfer/marketplace-search) — Ищет товары по фильтрам и цене на торговых площадках (★ 0, [установка](https://hubmcp.ru/server/entwerfer__marketplace-search/))
 
 ### [Яндекс Маркет](https://hubmcp.ru/mcp/yandex-market/)
 
@@ -849,9 +855,11 @@
 - [marketplace-mcp](https://github.com/YegorMy/marketplace-mcp) — Ищет товары и сравнивает цены на торговых площадках (★ 1, [установка](https://hubmcp.ru/server/yegormy__marketplace-mcp/))
 - [tkbk-mcp](https://github.com/tkbk-online/tkbk-mcp) — Читает заказы, остатки и отзывы из личных кабинетов торговых площадок (★ 1, [установка](https://hubmcp.ru/server/tkbk-online__tkbk-mcp/))
 - [deals-tracker](https://github.com/Faferer/deals-tracker) — Считывает цены товаров через отдельный профиль Chrome и ведёт их историю в SQLite (★ 0, [установка](https://hubmcp.ru/server/faferer__deals-tracker/))
+- [marketplace-search](https://github.com/Entwerfer/marketplace-search) — Ищет товары по фильтрам и цене на торговых площадках (★ 0, [установка](https://hubmcp.ru/server/entwerfer__marketplace-search/))
+- [marketplaces-mcp](https://github.com/whyshadx/marketplaces-mcp) — Ищет товары, читает карточки и каталоги продавцов на торговых площадках (★ 0, [установка](https://hubmcp.ru/server/whyshadx__marketplaces-mcp/))
+- [mpstats-mcp](https://github.com/snsudak/mpstats-mcp) — Читает товары, категории, бренды и прогнозы из API аналитики (★ 0, [установка](https://hubmcp.ru/server/snsudak__mpstats-mcp/))
 - [peakly-marketplace-mcp](https://github.com/borners-group/peakly-marketplace-mcp) — Читает сведённые и сверенные финансовые данные магазинов Wildberries, Ozon и Яндекс Маркета через официальный read-only MCP-сервер Peakly.… (★ 0, [установка](https://hubmcp.ru/server/borners-group__peakly-marketplace-mcp/))
-- [marketplaces-mcp-servers](https://github.com/MilleniumGenAI/marketplaces-mcp-servers) — Ищет товары и цены по запросу через платформу Apify (★ 5, не обновляется, [установка](https://hubmcp.ru/server/milleniumgenai__marketplaces-mcp-servers/))
-- [mcp-server-yandex-market-seller](https://github.com/dontsovcmc/mcp-server-yandex-market-seller) — Читает заказы, обновляет цены и остатки товаров через API (★ 1, не обновляется, [установка](https://hubmcp.ru/server/dontsovcmc__mcp-server-yandex-market-seller/))
+- …ещё 2 — [все серверы для Яндекс Маркет](https://hubmcp.ru/mcp/yandex-market/)
 
 ### [AliExpress Россия](https://hubmcp.ru/mcp/aliexpress-ru/)
 
@@ -958,7 +966,7 @@
 - [tg-max-mcp](https://github.com/minchiki/tg-max-mcp) — Читает и отправляет сообщения Telegram с личного VPS (★ 1, [установка](https://hubmcp.ru/server/minchiki__tg-max-mcp/))
 - [max-channel-mcp](https://github.com/eduard256/max-channel-mcp) — Публикует текст, фото и видео в каналы по запросу пользователя (★ 0, [установка](https://hubmcp.ru/server/eduard256__max-channel-mcp/))
 - [max-mcp-server](https://github.com/artgas1/max-mcp-server) — Читает переписку, ищет сообщения и скачивает медиа из личного аккаунта (★ 0, [установка](https://hubmcp.ru/server/artgas1__max-mcp-server/))
-- …ещё 8 — [все серверы для MAX (мессенджер)](https://hubmcp.ru/mcp/max-messenger/)
+- …ещё 6 — [все серверы для MAX (мессенджер)](https://hubmcp.ru/mcp/max-messenger/)
 
 ### [ВКонтакте](https://hubmcp.ru/mcp/vk/)
 
@@ -985,8 +993,8 @@
 - [WireCat ydisk](https://github.com/WireCatLabs/ydisk-cli) — Ищет текст выбранных папок локально на компьютере и обновляет файлы на месте (★ 1, [установка](https://hubmcp.ru/server/wirecatlabs__ydisk-cli/))
 - [yandex-calendar-mcp](https://github.com/PlatonKing/yandex-calendar-mcp) — Читает расписание, создаёт, переносит и удаляет события, отвечает на приглашения (★ 1, [установка](https://hubmcp.ru/server/platonking__yandex-calendar-mcp/))
 - [yandex-mail-mcp](https://github.com/dreamcatchered/yandex-mail-mcp) — Читает и отправляет письма, управляет черновиками и метками по протоколам IMAP и SMTP (★ 1, [установка](https://hubmcp.ru/server/dreamcatchered__yandex-mail-mcp/))
-- [KotMail](https://github.com/PsychoCatZ/KotMail) — Читает метаданные, текст и список вложений входящих писем (★ 0, [установка](https://hubmcp.ru/server/psychocatz__kotmail/))
-- …ещё 30 — [все серверы для Яндекс 360 (Почта, Диск, Календарь, Телемост)](https://hubmcp.ru/mcp/yandex-360/)
+- [agent-mail-setup](https://github.com/omiusgm/agent-mail-setup) — Читает и ищет сообщения по IMAP, скачивает вложения на macOS (★ 0, [установка](https://hubmcp.ru/server/omiusgm__agent-mail-setup/))
+- …ещё 33 — [все серверы для Яндекс 360 (Почта, Диск, Календарь, Телемост)](https://hubmcp.ru/mcp/yandex-360/)
 
 ### [Контур.Толк](https://hubmcp.ru/mcp/ktalk/)
 
@@ -1036,7 +1044,7 @@
 ### [Yandex Cloud](https://hubmcp.ru/mcp/yandex-cloud/)
 
 - [mcp](https://github.com/yandex-cloud/mcp) · **официальный** — Включает модули для развёртывания приложений, поиска по документации и управления serverless (★ 52, [установка](https://hubmcp.ru/server/yandex-cloud__mcp/))
-- [YaAll](https://github.com/theYahia/YaAll) — Читает отчёты и счётчики, ведёт статистику запросов, распознаёт и синтезирует речь в одном репозитории (★ 22, [установка](https://hubmcp.ru/server/theyahia__yaall/))
+- [YaAll](https://github.com/theYahia/YaAll) — Собирает статистику поисковых запросов и управляет задачами из единого репозитория (★ 22, [установка](https://hubmcp.ru/server/theyahia__yaall/))
 - [mcp-yandex-tracker](https://github.com/alsss9/mcp-yandex-tracker) — Управляет задачами, комментариями и связями в системе отслеживания (★ 1, [установка](https://hubmcp.ru/server/alsss9__mcp-yandex-tracker/))
 - [yandex-cloud-mcp](https://github.com/theYahia/yandex-cloud-mcp) — Управляет виртуальными машинами, бакетами и функциями в облаке из диалога (★ 1, [установка](https://hubmcp.ru/server/theyahia__yandex-cloud-mcp/))
 - [fincontext-mcp](https://github.com/alterfo/fincontext-mcp) — MCP-сервер для МойСклад, Точка Банк и Yandex Cloud: даёт AI-агенту живой финансовый контекст российского малого бизнеса. Читает консолидиро… (★ 0, [установка](https://hubmcp.ru/server/alterfo__fincontext-mcp/))
@@ -1052,14 +1060,13 @@
 - [datalens-mcp](https://github.com/datalens-tech/datalens-mcp) — Открывает публичный API LLM-агентам через шлюз из пяти команд (★ 5, [установка](https://hubmcp.ru/server/datalens-tech__datalens-mcp/))
 - [datalens-oss-api-and-mcp](https://github.com/DenisIsmagilov/datalens-oss-api-and-mcp) — Перенаправляет вызовы Public API в локальную сборку open-source версии (★ 5, [установка](https://hubmcp.ru/server/denisismagilov__datalens-oss-api-and-mcp/))
 - [ycli](https://github.com/bim-ba/ycli) — Управляет графиками, коллекциями и облачными окружениями (★ 5, [установка](https://hubmcp.ru/server/bim-ba__ycli/))
-- [DataLens](https://github.com/xiaoxiao050311/DataLens) — Выполняет только чтение SQL-запросов к импортированным локальным базам данных (★ 0, [установка](https://hubmcp.ru/server/xiaoxiao050311__datalens/))
 - [datalens-agent](https://github.com/Gajendra-Saini/datalens-agent) — Переводит вопросы на естественном языке в SQL-запросы к DuckDB и проверяет результат (★ 0, [установка](https://hubmcp.ru/server/gajendra-saini__datalens-agent/))
 - [datalens-mcp](https://github.com/Ayush2000Roy/datalens-mcp) — Анализирует локальные базы данных SQLite и CSV-файлы (★ 0, [установка](https://hubmcp.ru/server/ayush2000roy__datalens-mcp/))
 - [datalens-mcp](https://github.com/LTimur/datalens-mcp) — Управляет датасетами, чартами, дашбордами и вкладками по API (★ 0, [установка](https://hubmcp.ru/server/ltimur__datalens-mcp/))
 - [datalens-mcp](https://github.com/osipsemyon/datalens-mcp) — Читает и копирует дашборды, графики и датасеты через публичный API (★ 8, не обновляется, [установка](https://hubmcp.ru/server/osipsemyon__datalens-mcp/))
 - [datalens-mcp](https://github.com/snevolin/datalens-mcp) — Вызывает методы API и читает дашборды, датасеты и каталоги из облачного сервиса (★ 5, не обновляется, [установка](https://hubmcp.ru/server/snevolin__datalens-mcp/))
 - [datalens-mcp](https://github.com/javed937/datalens-mcp) — Выполняет запросы к базам данных на естественном языке (★ 0, не обновляется, [установка](https://hubmcp.ru/server/javed937__datalens-mcp/))
-- …ещё 1 — [все серверы для Яндекс DataLens](https://hubmcp.ru/mcp/datalens/)
+- [datalens-mcp](https://github.com/Ankit-dev007/datalens-mcp) — Ищет PII в таблицах и файлах и прослеживает происхождение данных (★ 0, не обновляется, [установка](https://hubmcp.ru/server/ankit-dev007__datalens-mcp/))
 
 ### [Cloud.ru (SberCloud)](https://hubmcp.ru/mcp/cloud-ru/)
 
@@ -1073,7 +1080,7 @@
 - [rusender-mcp-cloudru](https://github.com/Rusender/rusender-mcp-cloudru) — Управляет email-рассылками, контактами и доменами в аккаунте (★ 0, [установка](https://hubmcp.ru/server/rusender__rusender-mcp-cloudru/))
 - [cloudru-containerapps-mcp](https://github.com/Nick1994209/cloudru-containerapps-mcp) — Управляет контейнерными приложениями и задачами в облачной среде (★ 7, не обновляется, [установка](https://hubmcp.ru/server/nick1994209__cloudru-containerapps-mcp/))
 - [a2a-adk-mcp-example](https://github.com/cloud-ru/a2a-adk-mcp-example) — Получает погоду на сегодня и недельный прогноз для указанного города (★ 6, не обновляется, [установка](https://hubmcp.ru/server/cloud-ru__a2a-adk-mcp-example/))
-- …ещё 8 — [все серверы для Cloud.ru (SberCloud)](https://hubmcp.ru/mcp/cloud-ru/)
+- …ещё 6 — [все серверы для Cloud.ru (SberCloud)](https://hubmcp.ru/mcp/cloud-ru/)
 
 ### [Timeweb Cloud](https://hubmcp.ru/mcp/timeweb/)
 
