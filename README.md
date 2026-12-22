@@ -2,7 +2,7 @@
 
 Список MCP-серверов для российских сервисов: 1С, Ozon, Битрикс24, Tilda и других. Собран автоматически из GitHub и официального реестра MCP, полная версия с командами установки и конфигами — на [hubmcp.ru](https://hubmcp.ru).
 
-Данные на 2026-12-22: 1243 сервера для 144 сервисов, официальных — 41. Серверы в архиве и без описания возможностей не включены.
+Данные на 2026-12-22: 1244 сервера для 145 сервисов, официальных — 42. Серверы в архиве и без описания возможностей не включены.
 
 ## Категории
 
@@ -597,6 +597,10 @@
 - [Apify-Yandex-Reverse-Image-Search-API](https://github.com/johnisanerd/Apify-Yandex-Reverse-Image-Search-API) — Находит копии картинки и визуально похожие изображения по URL (★ 1, [установка](https://hubmcp.ru/server/johnisanerd__apify-yandex-reverse-image-search-api/))
 - [indexnow-mcp](https://github.com/cyber-kani/indexnow-mcp) — Отправляет URL в поисковые системы при изменении контента (★ 1, [установка](https://hubmcp.ru/server/cyber-kani__indexnow-mcp/))
 - …ещё 30 — [все серверы для Яндекс](https://hubmcp.ru/mcp/yandex/)
+
+### [Нюракс](https://hubmcp.ru/mcp/nurax/)
+
+- [Нюракс MCP](https://hubmcp.ru/server/nurax__nurax-mcp/) · **официальный** — Запускает задачи на облачном компьютере, управляет браузером, создаёт документы ([установка](https://hubmcp.ru/server/nurax__nurax-mcp/))
 
 ## Маркетинг, реклама и аналитика
 
