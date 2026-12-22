@@ -2,7 +2,7 @@
 
 Список MCP-серверов для российских сервисов: 1С, Ozon, Битрикс24, Tilda и других. Собран автоматически из GitHub и официального реестра MCP, полная версия с командами установки и конфигами — на [hubmcp.ru](https://hubmcp.ru).
 
-Данные на 2026-12-22: 1244 сервера для 145 сервисов, официальных — 42. Серверы в архиве и без описания возможностей не включены.
+Данные на 2026-12-22: 1243 сервера для 145 сервисов, официальных — 43. Серверы в архиве и без описания возможностей не включены.
 
 ## Категории
 
@@ -421,11 +421,11 @@
 - [ya360-mcp](https://github.com/cyxar4uk/ya360-mcp) — Читает и меняет задачи, письма и события из учётной записи пользователя (★ 7, [установка](https://hubmcp.ru/server/cyxar4uk__ya360-mcp/))
 - [ycli](https://github.com/bim-ba/ycli) — Управляет графиками, коллекциями и облачными окружениями (★ 5, [установка](https://hubmcp.ru/server/bim-ba__ycli/))
 - [mcp_servers](https://github.com/FractalizeR/mcp_servers) — Включает пакеты для интеграции с API и фреймворк для разработки (★ 2, [установка](https://hubmcp.ru/server/fractalizer__mcp_servers/))
-- [mcp-yandex-tracker](https://github.com/alsss9/mcp-yandex-tracker) — Управляет задачами, комментариями и связями в системе отслеживания (★ 1, [установка](https://hubmcp.ru/server/alsss9__mcp-yandex-tracker/))
 - [tracker_mcp](https://github.com/sdamarketing/tracker_mcp) — Ищет и редактирует задачи с комментариями и вложениями (★ 1, [установка](https://hubmcp.ru/server/sdamarketing__tracker_mcp/))
 - [yandex-tracker-mcp](https://github.com/kzmx23/yandex-tracker-mcp) — Управляет задачами, очередями, досками и целями через API (★ 1, [установка](https://hubmcp.ru/server/kzmx23__yandex-tracker-mcp/))
 - [yandex-tracker-mcp](https://github.com/LsMacox/yandex-tracker-mcp) — Создаёт и обновляет задачи, ищет через YQL и управляет очередями (★ 1, [установка](https://hubmcp.ru/server/lsmacox__yandex-tracker-mcp/))
-- …ещё 22 — [все серверы для Яндекс Трекер](https://hubmcp.ru/mcp/yandex-tracker/)
+- [yandex-tracker-mcp](https://github.com/kawaii-snafy/yandex-tracker-mcp) — Читает и изменяет задачи, комментарии и доски через REST API (★ 1, [установка](https://hubmcp.ru/server/kawaii-snafy__yandex-tracker-mcp/))
+- …ещё 21 — [все серверы для Яндекс Трекер](https://hubmcp.ru/mcp/yandex-tracker/)
 
 ### [Kaiten](https://hubmcp.ru/mcp/kaiten/)
 
@@ -481,12 +481,12 @@
 - [yandex-wiki-search-mcp](https://github.com/dlbolshov/yandex-wiki-search-mcp) — Ищет страницы и файлы по всему тексту, управляет вложениями и динамическими таблицами (★ 7, [установка](https://hubmcp.ru/server/dlbolshov__yandex-wiki-search-mcp/))
 - [ycli](https://github.com/bim-ba/ycli) — Управляет графиками, коллекциями и облачными окружениями (★ 5, [установка](https://hubmcp.ru/server/bim-ba__ycli/))
 - [mcp_servers](https://github.com/FractalizeR/mcp_servers) — Включает пакеты для интеграции с API и фреймворк для разработки (★ 2, [установка](https://hubmcp.ru/server/fractalizer__mcp_servers/))
-- [mcp-yandex-tracker](https://github.com/alsss9/mcp-yandex-tracker) — Управляет задачами, комментариями и связями в системе отслеживания (★ 1, [установка](https://hubmcp.ru/server/alsss9__mcp-yandex-tracker/))
 - [wiki-mcp](https://github.com/filipov-dev/wiki-mcp) — Управляет страницами, вложениями и комментариями через Public API (★ 0, [установка](https://hubmcp.ru/server/filipov-dev__wiki-mcp/))
 - [ya-yandex-wiki-mcp](https://hubmcp.ru/server/aponkratov__ya-yandex-wiki-mcp/) — Обрабатывает запросы ([установка](https://hubmcp.ru/server/aponkratov__ya-yandex-wiki-mcp/))
 - [yandex-wiki-mcp](https://github.com/in5pirer/yandex-wiki-mcp) — Читает и редактирует страницы, вложения и динамические таблицы через API (★ 0, [установка](https://hubmcp.ru/server/in5pirer__yandex-wiki-mcp/))
 - [yandex-wiki-mcp](https://github.com/APonkratov/yandex-wiki-mcp) — Читает и обновляет страницы, комментарии, вложения и динамические таблицы (★ 6, не обновляется, [установка](https://hubmcp.ru/server/aponkratov__yandex-wiki-mcp/))
-- …ещё 8 — [все серверы для Яндекс Вики](https://hubmcp.ru/mcp/yandex-wiki/)
+- [ya-wiki-mcp](https://github.com/imdeniil/ya-wiki-mcp) — Читает, создаёт и обновляет страницы и динамические таблицы через API (★ 1, не обновляется, [установка](https://hubmcp.ru/server/imdeniil__ya-wiki-mcp/))
+- …ещё 7 — [все серверы для Яндекс Вики](https://hubmcp.ru/mcp/yandex-wiki/)
 
 ### [Pyrus](https://hubmcp.ru/mcp/pyrus/)
 
@@ -762,7 +762,7 @@
 ### [RevRoute](https://hubmcp.ru/mcp/revroute/)
 
 - [RevRoute MCP](https://hubmcp.ru/server/revroute__revroute-mcp/) · **официальный** — Готовит партнёрскую программу, создаёт реферальные ссылки, показывает начисления ([установка](https://hubmcp.ru/server/revroute__revroute-mcp/))
-- [revroute-mcp](https://github.com/IndiFox/revroute-mcp) — Управляет короткими ссылками, доменами и партнёрской программой в рабочем пространстве (★ 0, не обновляется, [установка](https://hubmcp.ru/server/indifox__revroute-mcp/))
+- [revroute-mcp](https://github.com/IndiFox/revroute-mcp) · **официальный** — Управляет короткими ссылками, доменами и партнёрской программой в рабочем пространстве (★ 0, не обновляется, [установка](https://hubmcp.ru/server/indifox__revroute-mcp/))
 
 ## Маркетплейсы и торговля
 
@@ -1049,7 +1049,6 @@
 
 - [mcp](https://github.com/yandex-cloud/mcp) · **официальный** — Включает модули для развёртывания приложений, поиска по документации и управления serverless (★ 52, [установка](https://hubmcp.ru/server/yandex-cloud__mcp/))
 - [YaAll](https://github.com/theYahia/YaAll) — Собирает статистику поисковых запросов и управляет задачами из единого репозитория (★ 22, [установка](https://hubmcp.ru/server/theyahia__yaall/))
-- [mcp-yandex-tracker](https://github.com/alsss9/mcp-yandex-tracker) — Управляет задачами, комментариями и связями в системе отслеживания (★ 1, [установка](https://hubmcp.ru/server/alsss9__mcp-yandex-tracker/))
 - [yandex-cloud-mcp](https://github.com/theYahia/yandex-cloud-mcp) — Управляет виртуальными машинами, бакетами и функциями в облаке из диалога (★ 1, [установка](https://hubmcp.ru/server/theyahia__yandex-cloud-mcp/))
 - [fincontext-mcp](https://github.com/alterfo/fincontext-mcp) — MCP-сервер для МойСклад, Точка Банк и Yandex Cloud: даёт AI-агенту живой финансовый контекст российского малого бизнеса. Читает консолидиро… (★ 0, [установка](https://hubmcp.ru/server/alterfo__fincontext-mcp/))
 - [hse-mcp-club-schedule](https://github.com/rinalbh/hse-mcp-club-schedule) — Ищет аудитории студенческих клубов по идентификатору в расписании (★ 0, [установка](https://hubmcp.ru/server/rinalbh__hse-mcp-club-schedule/))
@@ -1057,7 +1056,8 @@
 - [mcp-yandex-direct](https://github.com/mercurio21/mcp-yandex-direct) — Управляет кампаниями, объявлениями, ключевыми фразами и ставками (★ 0, [установка](https://hubmcp.ru/server/mercurio21__mcp-yandex-direct/))
 - [yandex-cloud-docs-mcp](https://github.com/selivanov-tech/yandex-cloud-docs-mcp) — Ищет текст в локальной копии документации и читает файлы по строкам (★ 0, [установка](https://hubmcp.ru/server/selivanov-tech__yandex-cloud-docs-mcp/))
 - [yandex-direct-mcp](https://github.com/guyfullin10-lgtm/yandex-direct-mcp) — Управляет кампаниями, группами, объявлениями и ставками из AI-ассистентов (★ 0, [установка](https://hubmcp.ru/server/guyfullin10-lgtm__yandex-direct-mcp/))
-- …ещё 6 — [все серверы для Yandex Cloud](https://hubmcp.ru/mcp/yandex-cloud/)
+- [yandex-s3-mcp-ai-cli](https://github.com/stufently/yandex-s3-mcp-ai-cli) — Ищет файлы, показывает версии и восстанавливает резервные копии из объектного хранилища (★ 0, [установка](https://hubmcp.ru/server/stufently__yandex-s3-mcp-ai-cli/))
+- …ещё 5 — [все серверы для Yandex Cloud](https://hubmcp.ru/mcp/yandex-cloud/)
 
 ### [Яндекс DataLens](https://hubmcp.ru/mcp/datalens/)
 
