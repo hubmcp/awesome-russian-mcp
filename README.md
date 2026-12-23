@@ -2,7 +2,7 @@
 
 Список MCP-серверов для российских сервисов: 1С, Ozon, Битрикс24, Tilda и других. Собран автоматически из GitHub и официального реестра MCP, полная версия с командами установки и конфигами — на [hubmcp.ru](https://hubmcp.ru).
 
-Данные на 2026-12-23: 1244 сервера для 146 сервисов, официальных — 43. Серверы в архиве и без описания возможностей не включены.
+Данные на 2026-12-23: 1247 серверов для 149 сервисов, официальных — 46. Серверы в архиве и без описания возможностей не включены.
 
 ## Категории
 
@@ -387,6 +387,10 @@
 - [yandex-weather-mcp](https://github.com/aleks-yustas/yandex-weather-mcp) — Получает прогноз и текущие метеоусловия по координатам из внешнего API (★ 0, [установка](https://hubmcp.ru/server/aleks-yustas__yandex-weather-mcp/))
 - [mcp-yandex-weather](https://github.com/ivanscm/mcp-yandex-weather) — Читает температуру, ощущаемую температуру и ветер из SmartHome API (★ 3, не обновляется, [установка](https://hubmcp.ru/server/ivanscm__mcp-yandex-weather/))
 
+### [Letsim](https://hubmcp.ru/mcp/letsim/)
+
+- [Letsim — travel eSIM](https://hubmcp.ru/server/ru-letsim__esim/) · **официальный** — Подбирает туристическую eSIM под поездку, показывает цены в рублях, проверяет телефон ([установка](https://hubmcp.ru/server/ru-letsim__esim/))
+
 ## Задачи, HR и обучение
 
 ### [hh.ru (HeadHunter)](https://hubmcp.ru/mcp/hh/)
@@ -519,6 +523,10 @@
 
 - [Яндекс Формы MCP](https://hubmcp.ru/server/yandex-forms__yandex-forms-mcp/) · **официальный** — Создаёт и заполняет формы, получает ответы и передаёт их ассистенту для анализа ([установка](https://hubmcp.ru/server/yandex-forms__yandex-forms-mcp/))
 - [ycli](https://github.com/bim-ba/ycli) — Управляет графиками, коллекциями и облачными окружениями (★ 5, [установка](https://hubmcp.ru/server/bim-ba__ycli/))
+
+### [HireHi](https://hubmcp.ru/mcp/hirehi/)
+
+- [HireHi MCP](https://hubmcp.ru/server/hirehi__hirehi-mcp/) · **официальный** — Ищет вакансии, считает мэтч с резюме, готовит отклики и ведёт их трекер ([установка](https://hubmcp.ru/server/hirehi__hirehi-mcp/))
 
 ## ИИ и поиск
 
@@ -931,6 +939,10 @@
 - [mcp-where-to-watch](https://github.com/WarLikeLaux/mcp-where-to-watch) — Находит доступность фильмов и сериалов в российских стримингах по названию (★ 1, [установка](https://hubmcp.ru/server/warlikelaux__mcp-where-to-watch/))
 - [movie-metadata-mcp](https://github.com/wildcar/movie-metadata-mcp) — Собирает метаданные фильмов из TMDB, OMDb и poiskkino.dev (★ 0, [установка](https://hubmcp.ru/server/wildcar__movie-metadata-mcp/))
 - [kinopoisk-mcp](https://github.com/Lex74/kinopoisk-mcp) — Ищет фильмы и получает подборки по тематике из неофициального API (★ 0, не обновляется, [установка](https://hubmcp.ru/server/lex74__kinopoisk-mcp/))
+
+### [SCRN](https://hubmcp.ru/mcp/scrn/)
+
+- [SCRN MCP](https://hubmcp.ru/server/scrn__scrn-mcp/) · **официальный** — Показывает экраны и сценарии мобильных приложений, сравнивает версии интерфейса ([установка](https://hubmcp.ru/server/scrn__scrn-mcp/))
 
 ## Мессенджеры, почта и офис
 
