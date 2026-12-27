@@ -2,7 +2,7 @@
 
 Список MCP-серверов для российских сервисов: 1С, Ozon, Битрикс24, Tilda и других. Собран автоматически из GitHub и официального реестра MCP, полная версия с командами установки и конфигами — на [hubmcp.ru](https://hubmcp.ru).
 
-Данные на 2026-12-27: 1598 серверов для 173 сервисов, официальных — 74. Серверы в архиве и без описания возможностей не включены.
+Данные на 2026-12-27: 1605 серверов для 175 сервисов, официальных — 76. Серверы в архиве и без описания возможностей не включены.
 
 ## Категории
 
@@ -653,6 +653,10 @@
 
 - [mymeet-mcp-server](https://github.com/MyMeetAI/mymeet-mcp-server) · **официальный** — Ищет встречи в mymeet.ai, читает расшифровки и отчёты, запускает запись (★ 5, [установка](https://hubmcp.ru/server/mymeetai__mymeet-mcp-server/))
 
+### [Скайни](https://hubmcp.ru/mcp/skyny/)
+
+- [Skyny (Скайни)](https://hubmcp.ru/server/ru-skyny__mcp/) · **официальный** — Создаёт изображения, видео, музыку и озвучку, расшифровывает записи ([установка](https://hubmcp.ru/server/ru-skyny__mcp/))
+
 ## Маркетинг, реклама и аналитика
 
 ### [Яндекс Директ](https://hubmcp.ru/mcp/yandex-direct/)
@@ -1257,6 +1261,10 @@
 - [vkcloud-s3-mcp-ai-cli](https://github.com/stufently/vkcloud-s3-mcp-ai-cli) — Читает объекты и скачивает бэкапы из Hotbox/Icebox (★ 0, [установка](https://hubmcp.ru/server/stufently__vkcloud-s3-mcp-ai-cli/))
 - [vk-cloud-mcp-server](https://github.com/stockblog/vk-cloud-mcp-server) — Управляет виртуальными машинами и сетями в облачном проекте (★ 1, не обновляется, [установка](https://hubmcp.ru/server/stockblog__vk-cloud-mcp-server/))
 
+### [m-c-p.ru](https://hubmcp.ru/mcp/m-c-p/)
+
+- [m-c-p.ru MCP](https://hubmcp.ru/server/m-c-p__m-c-p-mcp/) · **официальный** — Публикует статические сайты из чата: предпросмотр, свой домен, формы, откат ([установка](https://hubmcp.ru/server/m-c-p__m-c-p-mcp/))
+
 ## Учёт, финансы и ЭДО
 
 ### [1С:Предприятие](https://hubmcp.ru/mcp/1c/)
@@ -1271,7 +1279,7 @@
 - [1c-buddy](https://github.com/ROCTUP/1c-buddy) — Отвечает на вопросы по платформе, проверяет и изменяет код, ищет документацию (★ 120, [установка](https://hubmcp.ru/server/roctup__1c-buddy/))
 - [1c-mcp-metacode](https://github.com/ROCTUP/1c-mcp-metacode) — Загружает метаданные и код конфигураций в графовую базу Neo4j (★ 119, [установка](https://hubmcp.ru/server/roctup__1c-mcp-metacode/))
 - [1c-testpilot](https://github.com/ROCTUP/1c-testpilot) — Управляет формами и данными тест-клиента по сетевому протоколу (★ 118, [установка](https://hubmcp.ru/server/roctup__1c-testpilot/))
-- …ещё 233 — [все серверы для 1С:Предприятие](https://hubmcp.ru/mcp/1c/)
+- …ещё 238 — [все серверы для 1С:Предприятие](https://hubmcp.ru/mcp/1c/)
 
 ### [Контур (Фокус, Экстерн, Эльба)](https://hubmcp.ru/mcp/kontur/)
 
