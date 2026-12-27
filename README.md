@@ -53,7 +53,7 @@
 
 - [mcp-plugin](https://github.com/retailcrm/mcp-plugin) · **официальный** — Ищет и проверяет GraphQL-документы в CRM (★ 4, [установка](https://hubmcp.ru/server/retailcrm__mcp-plugin/))
 - [retailcrm-mcp](https://github.com/theYahia/retailcrm-mcp) — Читает заказы, клиентов и товары интернет-магазина через API v5 (★ 2, [установка](https://hubmcp.ru/server/theyahia__retailcrm-mcp/))
-- [machine-bridge](https://github.com/kurzemnek/machine-bridge) — Читает обезличенные аналитические данные из локальной базы SQLite (★ 0, [установка](https://hubmcp.ru/server/kurzemnek__machine-bridge/))
+- [machine-bridge](https://github.com/kurzemnek/machine-bridge) — Выполняет ограниченные запросы SELECT к опубликованному слепку SQLite (★ 0, [установка](https://hubmcp.ru/server/kurzemnek__machine-bridge/))
 - [mcp-plugin](https://github.com/simla-tech/mcp-plugin) — Запрашивает подтверждение перед изменением данных в CRM (★ 0, [установка](https://hubmcp.ru/server/simla-tech__mcp-plugin/))
 - [retailcrm-mcp](https://github.com/veterinar/retailcrm-mcp) — Управляет заказами, клиентами и товарами в CRM-системе через API (★ 0, [установка](https://hubmcp.ru/server/veterinar__retailcrm-mcp/))
 - [retailcrm-mcp](https://github.com/aryazansev/retailcrm-mcp) — Читает и изменяет заказы, клиентов и товары в CRM-системе (★ 1, не обновляется, [установка](https://hubmcp.ru/server/aryazansev__retailcrm-mcp/))
@@ -61,7 +61,7 @@
 ### [Мегаплан](https://hubmcp.ru/mcp/megaplan/)
 
 - [megaplan-mcp](https://github.com/theYahia/megaplan-mcp) — Управляет задачами, сделками и проектами через API v3 (★ 2, [установка](https://hubmcp.ru/server/theyahia__megaplan-mcp/))
-- [machine-bridge](https://github.com/kurzemnek/machine-bridge) — Читает обезличенные аналитические данные из локальной базы SQLite (★ 0, [установка](https://hubmcp.ru/server/kurzemnek__machine-bridge/))
+- [machine-bridge](https://github.com/kurzemnek/machine-bridge) — Выполняет ограниченные запросы SELECT к опубликованному слепку SQLite (★ 0, [установка](https://hubmcp.ru/server/kurzemnek__machine-bridge/))
 
 ### [Телфин](https://hubmcp.ru/mcp/telphin/)
 
@@ -298,7 +298,7 @@
 ### [ФССП](https://hubmcp.ru/mcp/fssp/)
 
 - [inn-check-ru](https://github.com/ilyautov/inn-check-ru) — Собирает досье о компании по ИНН из открытых реестров (★ 10, [установка](https://hubmcp.ru/server/ilyautov__inn-check-ru/))
-- [clickfile-mcp](https://github.com/clickfileproject-source/clickfile-mcp) — Ищет сведения о компаниях и ИП по ИНН в государственных реестрах (★ 0, [установка](https://hubmcp.ru/server/clickfileproject-source__clickfile-mcp/))
+- [clickfile-mcp](https://github.com/clickfileproject-source/clickfile-mcp) — Проверяет российские компании и ИП по ИНН, ОГРН или названию через ClickFile.ru (★ 0, [установка](https://hubmcp.ru/server/clickfileproject-source__clickfile-mcp/))
 - [mcp-fssp](https://github.com/atomno-mcp/mcp-fssp) — Проверяет исполнительные производства физлиц и компаний по базе данных (★ 0, [установка](https://hubmcp.ru/server/atomno-mcp__mcp-fssp/))
 - [newdb-mcp-server](https://github.com/newdb-api/newdb-mcp-server) — Проверяет граждан и компании по официальным государственным реестрам (★ 0, [установка](https://hubmcp.ru/server/newdb-api__newdb-mcp-server/))
 
@@ -413,7 +413,7 @@
 - [ats-mcp-server](https://github.com/Alexvozhak/ats-mcp-server) — Агрегирует вакансии из публичных API систем найма и джоб-бордов в едином формате (★ 1, [установка](https://hubmcp.ru/server/alexvozhak__ats-mcp-server/))
 - [apirufy-mcp-examples](https://github.com/kiryazb/apirufy-mcp-examples) — Объединяет 174 метода для 72 веб-источников в одном интерфейсе (★ 0, [установка](https://hubmcp.ru/server/kiryazb__apirufy-mcp-examples/))
 - [browser-control-mcp](https://github.com/eno004731-cpu/browser-control-mcp) — Управляет вкладками Chrome и заполняет формы в существующей сессии пользователя (★ 0, [установка](https://hubmcp.ru/server/eno004731-cpu__browser-control-mcp/))
-- [careerflow-cli](https://github.com/danialyermekov/careerflow-cli) — Читает IT-вакансии, зарплаты и навыки с hh.kz, freehire, Himalayas и Remote OK (★ 0, [установка](https://hubmcp.ru/server/danialyermekov__careerflow-cli/))
+- [careerflow-cli](https://github.com/danialyermekov/careerflow-cli) — Собирает IT-вакансии и зарплаты по рынку Казахстана и России (★ 0, [установка](https://hubmcp.ru/server/danialyermekov__careerflow-cli/))
 - [hh-mcp-pro](https://github.com/evgenygurin/hh-mcp-pro) — Ищет вакансии и работодателей, ведёт отклики, резюме и переписку пользователя (★ 0, [установка](https://hubmcp.ru/server/evgenygurin__hh-mcp-pro/))
 - [mcp-hh-ru](https://github.com/svedum/mcp-hh-ru) — Читает вакансии, отклики и резюме соискателя или работодателя по токену (★ 0, [установка](https://hubmcp.ru/server/svedum__mcp-hh-ru/))
 - [ru-companies-mcp](https://github.com/glalker/ru-companies-mcp) — Ищет компании по категориям и регионам в каталоге, читает их отчётность и вакансии (★ 0, [установка](https://hubmcp.ru/server/glalker__ru-companies-mcp/))
@@ -465,7 +465,7 @@
 
 - [GetCourse MCP](https://hubmcp.ru/server/getcourse__getcourse-mcp/) · **официальный** — Получает пользователей, заказы и платежи школы, добавляет пользователей и создаёт заказы ([установка](https://hubmcp.ru/server/getcourse__getcourse-mcp/))
 - [getcourse-mcp](https://github.com/skiddgoddamn/getcourse-mcp) — Управляет доступом, группами, заказами и рассылками через браузер с активной сессией (★ 0, [установка](https://hubmcp.ru/server/skiddgoddamn__getcourse-mcp/))
-- [machine-bridge](https://github.com/kurzemnek/machine-bridge) — Читает обезличенные аналитические данные из локальной базы SQLite (★ 0, [установка](https://hubmcp.ru/server/kurzemnek__machine-bridge/))
+- [machine-bridge](https://github.com/kurzemnek/machine-bridge) — Выполняет ограниченные запросы SELECT к опубликованному слепку SQLite (★ 0, [установка](https://hubmcp.ru/server/kurzemnek__machine-bridge/))
 
 ### [Planfix](https://hubmcp.ru/mcp/planfix/)
 
@@ -751,7 +751,7 @@
 - [claude-plugins](https://github.com/askads/claude-plugins) — Собирает плагины Claude для рекламных кабинетов и аналитики (★ 3, [установка](https://hubmcp.ru/server/askads__claude-plugins/))
 - [vk-ads-mcp-all-in-one](https://github.com/sergeylopukhov/vk-ads-mcp-all-in-one) — Читает кампании, группы и объявления, получает статистику кабинета и ищет публичные сообщества (★ 2, [установка](https://hubmcp.ru/server/sergeylopukhov__vk-ads-mcp-all-in-one/))
 - [mcp-vk-ads](https://github.com/svedum/mcp-vk-ads) — Создаёт и меняет кампании, группы и объявления, читает статистику и баланс (★ 0, [установка](https://hubmcp.ru/server/svedum__mcp-vk-ads/))
-- [vk-ads-mcp](https://github.com/sxquer/vk-ads-mcp) — Локальный MCP-сервер для VK Рекламы на macOS. Code Mode, статистика, управление кампаниями и аудиториями, кэш SQLite и подтверждение измене… (★ 0, [установка](https://hubmcp.ru/server/sxquer__vk-ads-mcp/))
+- [vk-ads-mcp](https://github.com/sxquer/vk-ads-mcp) — Читает статистику и управляет рекламными кампаниями из Codex на macOS (★ 0, [установка](https://hubmcp.ru/server/sxquer__vk-ads-mcp/))
 - [vk-ads-mcp](https://github.com/nikolaymokh-dev/vk-ads-mcp) — Просматривает кампании, объявления, статистику и аудитории; создаёт и меняет их (★ 0, [установка](https://hubmcp.ru/server/nikolaymokh-dev__vk-ads-mcp/))
 - [vk-ads-mcp](https://github.com/lexamarketolog/vk-ads-mcp) — Управляет кампаниями, объявлениями и аудиториями, читает статистику и загружает креативы (★ 3, не обновляется, [установка](https://hubmcp.ru/server/lexamarketolog__vk-ads-mcp/))
 - …ещё 1 — [все серверы для VK Реклама (myTarget)](https://hubmcp.ru/mcp/vk-ads/)
@@ -783,7 +783,7 @@
 
 - [RuSender](https://github.com/Rusender/rusender-mcp) · **официальный** — Управляет email-рассылками и базой контактов через удалённый доступ (★ 5, [установка](https://hubmcp.ru/server/rusender__rusender-mcp/))
 - [email-agent](https://github.com/Lunevv/email-agent) — Помнит контекст проектов, собирает письма и проверяет их перед отправкой (★ 4, [установка](https://hubmcp.ru/server/lunevv__email-agent/))
-- [rusender-mcp-cloudru](https://github.com/Rusender/rusender-mcp-cloudru) — Управляет email-рассылками, контактами и доменами в аккаунте (★ 0, [установка](https://hubmcp.ru/server/rusender__rusender-mcp-cloudru/))
+- [rusender-mcp-cloudru](https://github.com/Rusender/rusender-mcp-cloudru) — Создаёт и запускает email-рассылки, ведёт контакты и настраивает домены аккаунта (★ 0, [установка](https://hubmcp.ru/server/rusender__rusender-mcp-cloudru/))
 
 ### [Carrot quest](https://hubmcp.ru/mcp/carrot-quest/)
 
@@ -946,7 +946,7 @@
 ### [AliExpress Россия](https://hubmcp.ru/mcp/aliexpress-ru/)
 
 - [shop-mcp](https://github.com/alarin/shop-mcp) — Ищет товары и объявления, читает карточки, отзывы и заказы через авторизованный Chrome (★ 1, [установка](https://hubmcp.ru/server/alarin__shop-mcp/))
-- [aliexpress-ru-mcp](https://github.com/egorcq/aliexpress-ru-mcp) — Читает поиск товаров и карточки страниц через браузер Chrome (★ 0, [установка](https://hubmcp.ru/server/egorcq__aliexpress-ru-mcp/))
+- [aliexpress-ru-mcp](https://github.com/egorcq/aliexpress-ru-mcp) — Читает выдачу товаров и карточки страниц через окно Chrome (★ 0, [установка](https://hubmcp.ru/server/egorcq__aliexpress-ru-mcp/))
 - [aliexpress-ru-mcp](https://github.com/SZhukovWork/aliexpress-ru-mcp) — Показывает цены в рублях, купоны и сроки доставки товаров (★ 0, [установка](https://hubmcp.ru/server/szhukovwork__aliexpress-ru-mcp/))
 - [marketplace-mcp](https://github.com/chernyshevnikita66-netizen/marketplace-mcp) — Ищет товары, показывает цены по вариантам и ведёт чаты с продавцами (★ 0, [установка](https://hubmcp.ru/server/chernyshevnikita66-netizen__marketplace-mcp/))
 
@@ -1128,7 +1128,7 @@
 
 ### [VK Teams](https://hubmcp.ru/mcp/vk-teams/)
 
-- [vkteams-mcp](https://github.com/widmo-ru/vkteams-mcp) — Читает чаты, сообщения и файлы, ищет людей и создаёт ссылки на звонки от имени одного человека (★ 0, [установка](https://hubmcp.ru/server/widmo-ru__vkteams-mcp/))
+- [vkteams-mcp](https://github.com/widmo-ru/vkteams-mcp) — Читает чаты и сообщения, скачивает файлы и создаёт ссылки на звонки от имени одного человека (★ 0, [установка](https://hubmcp.ru/server/widmo-ru__vkteams-mcp/))
 - [vkteams-mcp](https://github.com/Diesel-V/vkteams-mcp) — Читает историю сообщений и отправляет файлы в личках и групповых чатах личного аккаунта (★ 0, [установка](https://hubmcp.ru/server/diesel-v__vkteams-mcp/))
 - [mcp-server-max](https://github.com/Baho73/mcp-server-max) — Отправляет и читает сообщения, управляет чатами и закрепляет важные записи (★ 0, не обновляется, [установка](https://hubmcp.ru/server/baho73__mcp-server-max/))
 
@@ -1306,10 +1306,10 @@
 - [moysklad-mcp](https://github.com/theYahia/moysklad-mcp) — Ведёт каталог, остатки и заказы в торгово-складской системе через JSON API (★ 11, [установка](https://hubmcp.ru/server/theyahia__moysklad-mcp/))
 - [yzel](https://github.com/Aiyo28/yzel) — Связывает AI-ассистента с восемью сервисами через один пакет и общий CLI (★ 10, [установка](https://hubmcp.ru/server/aiyo28__yzel/))
 - [MoySklad MCP (RU)](https://github.com/ilyautov/moysklad-mcp-ru) — Читает остатки, товары, заказы и отчёты и создаёт черновики документов через JSON API 1.2 (★ 3, [установка](https://hubmcp.ru/server/ilyautov__moysklad-mcp-ru/))
-- [BormoSklad](https://github.com/Bormotoon/BormoSklad) — Ведёт товарный учёт, производство и финансы с совместимостью JSON API 1.2 (★ 0, [установка](https://hubmcp.ru/server/bormotoon__bormosklad/))
+- [BormoSklad](https://github.com/Bormotoon/BormoSklad) — Ведёт товароучёт, складские документы и себестоимость в self-hosted платформе BormoSklad (★ 0, [установка](https://hubmcp.ru/server/bormotoon__bormosklad/))
 - [claude-moysklad-mcp](https://github.com/stepan-cloud/claude-moysklad-mcp) — Читает и записывает товары, остатки, заказы и документы через JSON API 1.2 (★ 0, [установка](https://hubmcp.ru/server/stepan-cloud__claude-moysklad-mcp/))
 - [fincontext-mcp](https://github.com/alterfo/fincontext-mcp) — MCP-сервер для МойСклад, Точка Банк и Yandex Cloud: даёт AI-агенту живой финансовый контекст российского малого бизнеса. Читает консолидиро… (★ 0, [установка](https://hubmcp.ru/server/alterfo__fincontext-mcp/))
-- [machine-bridge](https://github.com/kurzemnek/machine-bridge) — Читает обезличенные аналитические данные из локальной базы SQLite (★ 0, [установка](https://hubmcp.ru/server/kurzemnek__machine-bridge/))
+- [machine-bridge](https://github.com/kurzemnek/machine-bridge) — Выполняет ограниченные запросы SELECT к опубликованному слепку SQLite (★ 0, [установка](https://hubmcp.ru/server/kurzemnek__machine-bridge/))
 - [mcp-moysklad](https://github.com/Pelmenya/mcp-moysklad) — Читает товары, остатки и заказы из ERP-системы (★ 0, не обновляется, [установка](https://hubmcp.ru/server/pelmenya__mcp-moysklad/))
 - [moysklad-mcp-ru](https://github.com/marfarin/moysklad-mcp-ru) — Читает остатки, заказы и отчёты по API и создаёт черновики документов с подтверждениями (★ 0, не обновляется, [установка](https://hubmcp.ru/server/marfarin__moysklad-mcp-ru/))
 
@@ -1320,7 +1320,7 @@
 - [ru-companies-mcp](https://github.com/glalker/ru-companies-mcp) — Ищет компании по категориям и регионам в каталоге, читает их отчётность и вакансии (★ 0, [установка](https://hubmcp.ru/server/glalker__ru-companies-mcp/))
 - [saby-mcp](https://github.com/YaleRU/saby-mcp) — Читает задачи, диалоги и события календаря сотрудника из онлайн-кабинета (★ 0, [установка](https://hubmcp.ru/server/yaleru__saby-mcp/))
 - [saby-mcp-ro](https://github.com/thefreejr/saby-mcp-ro) — Читает документы, задачи, контрагентов, организации и сертификаты по API (★ 0, [установка](https://hubmcp.ru/server/thefreejr__saby-mcp-ro/))
-- [saby-sbis-mcp](https://github.com/grebennikovxyz/saby-sbis-mcp) — Возвращает документы, остатки и статусы отчётов из кабинета организации (★ 0, [установка](https://hubmcp.ru/server/grebennikovxyz__saby-sbis-mcp/))
+- [saby-sbis-mcp](https://github.com/grebennikovxyz/saby-sbis-mcp) — Читает документы, отчётность и остатки из кабинета организации (★ 0, [установка](https://hubmcp.ru/server/grebennikovxyz__saby-sbis-mcp/))
 - [sbis-mcp](https://github.com/pyrfor/sbis-mcp) — Читает юридически значимые документы и контрагентов через JSON-RPC API (★ 0, [установка](https://hubmcp.ru/server/pyrfor__sbis-mcp/))
 
 ### [ПланФакт](https://hubmcp.ru/mcp/planfact/)
