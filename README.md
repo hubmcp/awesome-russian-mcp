@@ -2,7 +2,7 @@
 
 Список MCP-серверов для российских сервисов: 1С, Ozon, Битрикс24, Tilda и других. Собран автоматически из GitHub и официального реестра MCP, полная версия с командами установки и конфигами — на [hubmcp.ru](https://hubmcp.ru).
 
-Данные на 2026-12-28: 1612 серверов для 176 сервисов, официальных — 77. Серверы в архиве и без описания возможностей не включены.
+Данные на 2026-12-28: 1621 сервер для 182 сервисов, официальных — 81. Серверы в архиве и без описания возможностей не включены.
 
 ## Категории
 
@@ -112,6 +112,10 @@
 ### [Watbot](https://hubmcp.ru/mcp/watbot/)
 
 - [Watbot MCP](https://hubmcp.ru/server/watbot__watbot-mcp/) · **официальный** — Собирает в Watbot чат-ботов, мини-приложения, лендинги и черновики рассылок ([установка](https://hubmcp.ru/server/watbot__watbot-mcp/))
+
+### [WorkAB](https://hubmcp.ru/mcp/workab/)
+
+- [WorkAB — 8 проверок смет с PDF и 6 видов работ](https://hubmcp.ru/server/ru-workab__estimates/) · **официальный** — Проверяет сметы: арифметику, дубли, полноту, цены и объёмы перед КС-2 и КС-3 ([установка](https://hubmcp.ru/server/ru-workab__estimates/))
 
 ## Банки, платежи и инвестиции
 
@@ -327,6 +331,10 @@
 
 - [NewDB MCP](https://hubmcp.ru/server/newdb__newdb-mcp/) · **официальный** — Проверяет компании, людей и недвижимость по реестрам, судам и долгам ([установка](https://hubmcp.ru/server/newdb__newdb-mcp/))
 - [newdb-mcp-server](https://github.com/newdb-api/newdb-mcp-server) — Проверяет граждан и компании по официальным государственным реестрам (★ 0, [установка](https://hubmcp.ru/server/newdb-api__newdb-mcp-server/))
+
+### [ЕМИАС](https://hubmcp.ru/mcp/emias/)
+
+- [med-mcp](https://github.com/and7ey/med-mcp) — Читает медкарту, подбирает врача и создаёт запись через личный кабинет (★ 0, [установка](https://hubmcp.ru/server/and7ey__med-mcp/))
 
 ## Доставка, карты и путешествия
 
@@ -569,6 +577,14 @@
 ### [Unicraft](https://hubmcp.ru/mcp/unicraft/)
 
 - [Unicraft MCP](https://hubmcp.ru/server/unicraft__unicraft-mcp/) · **официальный** — Подключает ИИ-ассистента к платформе обучения Unicraft ([установка](https://hubmcp.ru/server/unicraft__unicraft-mcp/))
+
+### [Хелпкамп](https://hubmcp.ru/mcp/helpcamp/)
+
+- [Хелпкамп MCP](https://hubmcp.ru/server/helpcamp__helpcamp-mcp/) · **официальный** — Ищет ответы в базе знаний, пишет и публикует статьи, показывает их статистику ([установка](https://hubmcp.ru/server/helpcamp__helpcamp-mcp/))
+
+### [Linnex](https://hubmcp.ru/mcp/linnex/)
+
+- [Linnex](https://github.com/zamb124/linnex-plugins) · **официальный** — Ищет по документам, почте, чатам, задачам, вики и складу компании в Linnex ([установка](https://hubmcp.ru/server/zamb124__linnex-plugins/))
 
 ## ИИ и поиск
 
@@ -892,7 +908,7 @@
 - [avito-mcp-plugin](https://github.com/evgenygurin/avito-mcp-plugin) — Собирает новые и подешевевшие объявления из каталога (★ 10, [установка](https://hubmcp.ru/server/evgenygurin__avito-mcp-plugin/))
 - [avito-mcp-server](https://github.com/foorsee/avito-mcp-server) — Ищет объявления, получает карточки товаров и ведёт переписку в чатах (★ 8, [установка](https://hubmcp.ru/server/foorsee__avito-mcp-server/))
 - [avito-personal-mcp](https://github.com/AlexButiev/avito-personal-mcp) — Ищет объявления и читает историю сообщений через авторизованную сессию браузера (★ 5, [установка](https://hubmcp.ru/server/alexbutiev__avito-personal-mcp/))
-- …ещё 23 — [все серверы для Авито](https://hubmcp.ru/mcp/avito/)
+- …ещё 24 — [все серверы для Авито](https://hubmcp.ru/mcp/avito/)
 
 ### [Wildberries](https://hubmcp.ru/mcp/wildberries/)
 
@@ -1270,6 +1286,10 @@
 
 - [m-c-p.ru MCP](https://hubmcp.ru/server/m-c-p__m-c-p-mcp/) · **официальный** — Публикует статические сайты из чата: предпросмотр, свой домен, формы, откат ([установка](https://hubmcp.ru/server/m-c-p__m-c-p-mcp/))
 
+### [PENROUZ](https://hubmcp.ru/mcp/penrouz/)
+
+- [PENROUZ MCP](https://hubmcp.ru/server/penrouz__penrouz-mcp/) · **официальный** — Даёт ассистенту доступ к файлам, терминалу и процессам на ваших компьютерах ([установка](https://hubmcp.ru/server/penrouz__penrouz-mcp/))
+
 ## Учёт, финансы и ЭДО
 
 ### [1С:Предприятие](https://hubmcp.ru/mcp/1c/)
@@ -1336,6 +1356,12 @@
 
 - [Финтабло MCP](https://hubmcp.ru/server/fintablo__fintablo-mcp/) · **официальный** — Читает отчёты Финтабло: ДДС, прибыли и убытки, баланс, операции и остатки ([установка](https://hubmcp.ru/server/fintablo__fintablo-mcp/))
 - [fintablo-mcp](https://github.com/OlegStanKoptev/fintablo-mcp) — Вычисляет незавершённое производство по сделке из API (★ 0, не обновляется, [установка](https://hubmcp.ru/server/olegstankoptev__fintablo-mcp/))
+
+### [Directum](https://hubmcp.ru/mcp/directum/)
+
+- [Directum RX](https://github.com/drxinfra/rxmcp) — Читает задания, документы, доски и проекты системы (★ 1, [установка](https://hubmcp.ru/server/drxinfra__rxmcp/))
+- [directumrxmcp](https://github.com/Alexandrgourin/directumrxmcp) — Управляет сущностями и операциями через OData API и ищет по справке системы (★ 1, [установка](https://hubmcp.ru/server/alexandrgourin__directumrxmcp/))
+- [rxkb](https://github.com/drxinfra/rxkb) — Public MCP server with the drxinfra.ru knowledge base for Directum RX admins: errors by log line, articles, sizing calculators, checklists.… (★ 0, [установка](https://hubmcp.ru/server/drxinfra__rxkb/))
 
 ## Как попасть в список
 
