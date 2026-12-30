@@ -2,7 +2,7 @@
 
 Список MCP-серверов для российских сервисов: 1С, Ozon, Битрикс24, Tilda и других. Собран автоматически из GitHub и официального реестра MCP, полная версия с командами установки и конфигами — на [hubmcp.ru](https://hubmcp.ru).
 
-Данные на 2026-12-30: 1635 серверов для 184 сервисов, официальных — 82. Серверы в архиве и без описания возможностей не включены.
+Данные на 2026-12-30: 1637 серверов для 186 сервисов, официальных — 85. Серверы в архиве и без описания возможностей не включены.
 
 ## Категории
 
@@ -255,6 +255,7 @@
 - [tender-pomoshnik](https://github.com/kozhevnikovai/tender-pomoshnik) — Разбирает тендерную документацию и извещения по номеру из ЕИС (★ 1, [установка](https://hubmcp.ru/server/kozhevnikovai__tender-pomoshnik/))
 - [Krasoft Russian Public Procurement](https://hubmcp.ru/server/ru-krasoft__zakupki/) — Ищет тендеры, контракты и рыночные данные по 44-FZ и 223-FZ ([установка](https://hubmcp.ru/server/ru-krasoft__zakupki/))
 - [tendik-mcp](https://github.com/maxyotka/tendik-mcp) — Ищет российские закупки по товарам и регионам (★ 0, [установка](https://hubmcp.ru/server/maxyotka__tendik-mcp/))
+- [СверкаРФ: закупки ЕИС и расчёты](https://hubmcp.ru/server/ru-sverkarf-ai__biz/) — Ищет закупки в ЕИС по словам, считает обеспечение заявки и контракта ([установка](https://hubmcp.ru/server/ru-sverkarf-ai__biz/))
 - [tender-mcp](https://github.com/makarovartyom/tender-mcp) — Парсит XML-файлы закупок и вычисляет риски демпинга (★ 0, не обновляется, [установка](https://hubmcp.ru/server/makarovartyom__tender-mcp/))
 
 ### [Банк России (ЦБ РФ)](https://hubmcp.ru/mcp/cbr/)
@@ -287,7 +288,7 @@
 - [apirufy-mcp-examples](https://github.com/kiryazb/apirufy-mcp-examples) — Объединяет 174 метода для 72 веб-источников в одном интерфейсе (★ 0, [установка](https://hubmcp.ru/server/kiryazb__apirufy-mcp-examples/))
 - [cernix-mcp](https://github.com/Sibear24/cernix-mcp) — Ищет данные о российских компаниях в официальных госреестрах по ИНН и названию (★ 0, [установка](https://hubmcp.ru/server/sibear24__cernix-mcp/))
 - [clickfile-mcp](https://github.com/clickfileproject-source/clickfile-mcp) — Проверяет российские компании и ИП по ИНН, ОГРН или названию через ClickFile.ru (★ 0, [установка](https://hubmcp.ru/server/clickfileproject-source__clickfile-mcp/))
-- …ещё 8 — [все серверы для ФНС / ЕГРЮЛ](https://hubmcp.ru/mcp/fns/)
+- …ещё 7 — [все серверы для ФНС / ЕГРЮЛ](https://hubmcp.ru/mcp/fns/)
 
 ### [СудАкт](https://hubmcp.ru/mcp/sudact/)
 
@@ -325,10 +326,6 @@
 - [СверкаРФ: ФСТЭК и инциденты](https://hubmcp.ru/server/ru-sverkarf-ai__sec/) — Ищет уязвимости в БДУ ФСТЭК по CVE и ключевым словам, подбирает угрозы УБИ ([установка](https://hubmcp.ru/server/ru-sverkarf-ai__sec/))
 - [fstec-mcp](https://github.com/0himera/fstec-mcp) — Ищет уязвимости по ключевым словам в локальном Excel-файле (★ 0, не обновляется, [установка](https://hubmcp.ru/server/0himera__fstec-mcp/))
 
-### [Мой налог (НПД)](https://hubmcp.ru/mcp/moy-nalog/)
-
-- [СверкаРФ: контрагенты и самозанятые](https://hubmcp.ru/server/ru-sverkarf-ai__kontragent/) — Проверяет статус самозанятого и показывает профиль компании по ИНН из сервисов ФНС ([установка](https://hubmcp.ru/server/ru-sverkarf-ai__kontragent/))
-
 ### [Сверка](https://hubmcp.ru/mcp/sverka/)
 
 - [Sverka — Russian counterparty verification](https://github.com/cool3401/sverka-mcp) · **официальный** — Проверяет российские компании и ИП по ИНН через открытые реестры (★ 0, [установка](https://hubmcp.ru/server/cool3401__sverka-mcp/))
@@ -345,6 +342,10 @@
 ### [KontragentPro](https://hubmcp.ru/mcp/kontragentpro/)
 
 - [KontragentPro](https://github.com/kontragentpro/kontragentpro-mcp) · **официальный** — Проверяет российские компании и ИП по ИНН или названию: реестры, финансы, риски (★ 1, [установка](https://hubmcp.ru/server/kontragentpro__kontragentpro-mcp/))
+
+### [BINDX](https://hubmcp.ru/mcp/bindx/)
+
+- [BINDX — Russian B2B Companies, People & Founders](https://hubmcp.ru/server/ai-bindx__mcp/) · **официальный** — Ищет компании по товару, региону и выручке, проверяет их по ИНН ([установка](https://hubmcp.ru/server/ai-bindx__mcp/))
 
 ## Доставка, карты и путешествия
 
@@ -398,7 +399,6 @@
 ### [Почта России](https://hubmcp.ru/mcp/pochta/)
 
 - [pochta-russia-mcp](https://github.com/theYahia/pochta-russia-mcp) — Отслеживает отправления и рассчитывает сроки доставки по трек-номеру и индексам (★ 1, [установка](https://hubmcp.ru/server/theyahia__pochta-russia-mcp/))
-- [СверкаРФ: тарифы Почты России](https://hubmcp.ru/server/ru-sverkarf-ai__geo/) — Считает тариф и срок доставки Почты России между двумя индексами ([установка](https://hubmcp.ru/server/ru-sverkarf-ai__geo/))
 
 ### [Яндекс Лавка](https://hubmcp.ru/mcp/yandex-lavka/)
 
@@ -597,6 +597,10 @@
 
 - [Linnex](https://github.com/zamb124/linnex-plugins) · **официальный** — Ищет по документам, почте, чатам, задачам, вики и складу компании в Linnex ([установка](https://hubmcp.ru/server/zamb124__linnex-plugins/))
 
+### [Глинка](https://hubmcp.ru/mcp/glinka/)
+
+- [Глинка MCP](https://hubmcp.ru/server/glinka__glinka-mcp/) · **официальный** — Читает и создаёт страницы, ведёт базы данных и комментарии в Глинке ([установка](https://hubmcp.ru/server/glinka__glinka-mcp/))
+
 ## ИИ и поиск
 
 ### [Алиса (Яндекс)](https://hubmcp.ru/mcp/alice/)
@@ -683,6 +687,10 @@
 ### [Скайни](https://hubmcp.ru/mcp/skyny/)
 
 - [Skyny (Скайни)](https://hubmcp.ru/server/ru-skyny__mcp/) · **официальный** — Создаёт изображения, видео, музыку и озвучку, расшифровывает записи ([установка](https://hubmcp.ru/server/ru-skyny__mcp/))
+
+### [WonderScribe](https://hubmcp.ru/mcp/wonderscribe/)
+
+- [WonderScribe MCP](https://hubmcp.ru/server/wonderscribe__wonderscribe-mcp/) · **официальный** — Ищет по расшифровкам встреч, делает протоколы и субтитры, записывает созвоны ([установка](https://hubmcp.ru/server/wonderscribe__wonderscribe-mcp/))
 
 ## Маркетинг, реклама и аналитика
 
