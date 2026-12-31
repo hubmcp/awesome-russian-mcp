@@ -24,10 +24,10 @@
 ### [Битрикс24](https://hubmcp.ru/mcp/bitrix24/)
 
 - [Bitrix24](https://hubmcp.ru/server/bitrix24__bitrix24/) · **официальный** — Ведёт задачи и сделки CRM, меняет отделы, приглашает сотрудников, читает и отправляет письма ([установка](https://hubmcp.ru/server/bitrix24__bitrix24/))
-- [Bitrix MCP](https://github.com/bitrix24/mcp-rest-doc) · **официальный** — Ищет методы и статьи в актуальной документации REST API (★ 8, не обновляется, [установка](https://hubmcp.ru/server/bitrix24__mcp-rest-doc/))
+- [Bitrix MCP](https://github.com/bitrix24/mcp-rest-doc) · **официальный** — Ищет методы и статьи в документации REST API (★ 8, не обновляется, [установка](https://hubmcp.ru/server/bitrix24__mcp-rest-doc/))
 - [yzel](https://github.com/Aiyo28/yzel) — Связывает AI-ассистента с учётной системой и маркетплейсами через OData и REST API (★ 10, [установка](https://hubmcp.ru/server/aiyo28__yzel/))
 - [b24-ui](https://github.com/bx-shef/b24-ui) — Ищет компоненты интерфейса в документации сайта (★ 9, [установка](https://hubmcp.ru/server/bx-shef__b24-ui/))
-- [b24-js-sdk](https://github.com/bx-shef/b24-js-sdk) — Находит страницы документации и примеры для AI-агентов (★ 8, [установка](https://hubmcp.ru/server/bx-shef__b24-js-sdk/))
+- [b24-js-sdk](https://github.com/bx-shef/b24-js-sdk) — Ищет документацию и примеры кода в репозитории JS SDK (★ 8, [установка](https://hubmcp.ru/server/bx-shef__b24-js-sdk/))
 - [bitrix-mcp-public-server](https://github.com/mibazarow/bitrix-mcp-public-server) — Читает исходный код и документацию фреймворка из локальной установки (★ 4, [установка](https://hubmcp.ru/server/mibazarow__bitrix-mcp-public-server/))
 - [bitrix_mcp](https://github.com/warenikov/bitrix_mcp) — Открывает языковым моделям доступ к инфоблокам и профилю посетителя на сайте (★ 4, [установка](https://hubmcp.ru/server/warenikov__bitrix_mcp/))
 - [mcp_b24](https://github.com/kostikpenzin/mcp_b24) — Выполняет вызовы REST API портала через вебхук или OAuth (★ 3, [установка](https://hubmcp.ru/server/kostikpenzin__mcp_b24/))
@@ -74,7 +74,7 @@
 
 ### [Flowlu](https://hubmcp.ru/mcp/flowlu/)
 
-- [Flowlu MCP by usefulapi](https://github.com/m190/usefulapi-mcp) — Управляет сделками и задачами в CRM ([установка](https://hubmcp.ru/server/m190__usefulapi-mcp/))
+- [Flowlu MCP by usefulapi](https://github.com/m190/usefulapi-mcp) — Управляет сделками, контактами и задачами в CRM-системе ([установка](https://hubmcp.ru/server/m190__usefulapi-mcp/))
 
 ### [Exolve (МТС)](https://hubmcp.ru/mcp/exolve/)
 
@@ -173,7 +173,7 @@
 ### [Московская биржа (MOEX)](https://hubmcp.ru/mcp/moex/)
 
 - [mcp-server](https://github.com/finmap-org/mcp-server) — Читает исторические данные котировок с фондовых бирж (★ 15, [установка](https://hubmcp.ru/server/finmap-org__mcp-server/))
-- [apirufy-mcp-examples](https://github.com/kiryazb/apirufy-mcp-examples) — Объединяет 174 метода для 72 веб-источников в одном интерфейсе (★ 0, [установка](https://hubmcp.ru/server/kiryazb__apirufy-mcp-examples/))
+- [apirufy-mcp-examples](https://github.com/kiryazb/apirufy-mcp-examples) — Ищет коннекторы и читает данные из удалённого каталога (★ 0, [установка](https://hubmcp.ru/server/kiryazb__apirufy-mcp-examples/))
 - [market-mcp](https://github.com/konstantinmk/market-mcp) — Читает котировки, свечи и стакан по тикерам (★ 0, [установка](https://hubmcp.ru/server/konstantinmk__market-mcp/))
 - [mcp-moex](https://github.com/DED-Zlodey/mcp-moex) — Читает котировки акций, облигаций и валют из открытого API ISS (★ 0, [установка](https://hubmcp.ru/server/ded-zlodey__mcp-moex/))
 - [mcp-moex](https://github.com/AlekseyOsikov/mcp-moex) — Читает котировки и историю бумаг, считает метрики и сравнивает (★ 0, [установка](https://hubmcp.ru/server/alekseyosikov__mcp-moex/))
@@ -253,7 +253,7 @@
 
 - [mcp-zakupki](https://github.com/atomno-mcp/mcp-zakupki) — Ищет тендеры на zakupki.gov.ru по словам и реестровым номерам (★ 8, [установка](https://hubmcp.ru/server/atomno-mcp__mcp-zakupki/))
 - [tender-pomoshnik](https://github.com/kozhevnikovai/tender-pomoshnik) — Разбирает тендерную документацию и извещения по номеру из ЕИС (★ 1, [установка](https://hubmcp.ru/server/kozhevnikovai__tender-pomoshnik/))
-- [Krasoft Russian Public Procurement](https://hubmcp.ru/server/ru-krasoft__zakupki/) — Ищет тендеры, контракты и рыночные данные по 44-FZ и 223-FZ ([установка](https://hubmcp.ru/server/ru-krasoft__zakupki/))
+- [Krasoft Russian Public Procurement](https://hubmcp.ru/server/ru-krasoft__zakupki/) — Ищет тендеры, контракты и планы-графики по тексту и фильтрам ([установка](https://hubmcp.ru/server/ru-krasoft__zakupki/))
 - [tendik-mcp](https://github.com/maxyotka/tendik-mcp) — Ищет российские закупки по товарам и регионам (★ 0, [установка](https://hubmcp.ru/server/maxyotka__tendik-mcp/))
 - [СверкаРФ: закупки ЕИС и расчёты](https://hubmcp.ru/server/ru-sverkarf-ai__biz/) — Ищет закупки в ЕИС по словам, считает обеспечение заявки и контракта ([установка](https://hubmcp.ru/server/ru-sverkarf-ai__biz/))
 - [tender-mcp](https://github.com/makarovartyom/tender-mcp) — Парсит XML-файлы закупок и вычисляет риски демпинга (★ 0, не обновляется, [установка](https://hubmcp.ru/server/makarovartyom__tender-mcp/))
@@ -265,7 +265,7 @@
 - [cbr-mcp](https://github.com/theYahia/cbr-mcp) — Читает официальные курсы валют, ключевую ставку и цены на металлы из открытого API (★ 1, [установка](https://hubmcp.ru/server/theyahia__cbr-mcp/))
 - [mcp-cbr-rates](https://github.com/atomno-mcp/mcp-cbr-rates) — Читает валютные котировки, ключевую ставку и инфляцию из открытых источников (★ 1, [установка](https://hubmcp.ru/server/atomno-mcp__mcp-cbr-rates/))
 - [ru-business-mcp](https://github.com/penmadebykisss/ru-business-mcp) — Проверяет контрагентов по ИНН и считает проценты за просрочку платежа (★ 1, [установка](https://hubmcp.ru/server/penmadebykisss__ru-business-mcp/))
-- [apirufy-mcp-examples](https://github.com/kiryazb/apirufy-mcp-examples) — Объединяет 174 метода для 72 веб-источников в одном интерфейсе (★ 0, [установка](https://hubmcp.ru/server/kiryazb__apirufy-mcp-examples/))
+- [apirufy-mcp-examples](https://github.com/kiryazb/apirufy-mcp-examples) — Ищет коннекторы и читает данные из удалённого каталога (★ 0, [установка](https://hubmcp.ru/server/kiryazb__apirufy-mcp-examples/))
 - [Cbr Ru](https://github.com/pipeworx-io/mcp-cbr-ru) — Читает ключевую ставку и курсы валют к рублю на дату или диапазон дат (★ 0, [установка](https://hubmcp.ru/server/pipeworx-io__mcp-cbr-ru/))
 - [cbr-currency-rate](https://github.com/tordagaz-ops/cbr-currency-rate) — Читает официальные курсы валют из публичных XML-потоков без ключа (★ 0, [установка](https://hubmcp.ru/server/tordagaz-ops__cbr-currency-rate/))
 - [cbr-mcp](https://github.com/mrfentmen/cbr-mcp) — Читает ежедневные курсы валют из официального источника ([установка](https://hubmcp.ru/server/mrfentmen__cbr-mcp/))
@@ -285,7 +285,7 @@
 - [biziq-ai](https://github.com/biziq-ai/biziq-ai) — Ищет компании по ИНН и проверяет риски контрагентов в реестре (★ 1, [установка](https://hubmcp.ru/server/biziq-ai__biziq-ai/))
 - [payforapi](https://github.com/saymon-agent/payforapi) — Проверяет данные компаний и отслеживает отправления Почты России (★ 1, [установка](https://hubmcp.ru/server/saymon-agent__payforapi/))
 - [ru-business-mcp](https://github.com/penmadebykisss/ru-business-mcp) — Проверяет контрагентов по ИНН и считает проценты за просрочку платежа (★ 1, [установка](https://hubmcp.ru/server/penmadebykisss__ru-business-mcp/))
-- [apirufy-mcp-examples](https://github.com/kiryazb/apirufy-mcp-examples) — Объединяет 174 метода для 72 веб-источников в одном интерфейсе (★ 0, [установка](https://hubmcp.ru/server/kiryazb__apirufy-mcp-examples/))
+- [apirufy-mcp-examples](https://github.com/kiryazb/apirufy-mcp-examples) — Ищет коннекторы и читает данные из удалённого каталога (★ 0, [установка](https://hubmcp.ru/server/kiryazb__apirufy-mcp-examples/))
 - [cernix-mcp](https://github.com/Sibear24/cernix-mcp) — Ищет данные о российских компаниях в официальных госреестрах по ИНН и названию (★ 0, [установка](https://hubmcp.ru/server/sibear24__cernix-mcp/))
 - [clickfile-mcp](https://github.com/clickfileproject-source/clickfile-mcp) — Проверяет российские компании и ИП по ИНН, ОГРН или названию через ClickFile.ru (★ 0, [установка](https://hubmcp.ru/server/clickfileproject-source__clickfile-mcp/))
 - …ещё 7 — [все серверы для ФНС / ЕГРЮЛ](https://hubmcp.ru/mcp/fns/)
@@ -351,9 +351,9 @@
 
 ### [Aviasales / Travelpayouts](https://hubmcp.ru/mcp/aviasales/)
 
-- [travel-search-ru](https://github.com/MissiaL/travel-search-ru) — Ищет туры, отели, авиа и поезда с ценами и ссылками на выдачу (★ 25, [установка](https://hubmcp.ru/server/missial__travel-search-ru/))
+- [travel-search-ru](https://github.com/MissiaL/travel-search-ru) — Ищет туры, отели, билеты на самолёт и поезд, а также экскурсии с ценами и ссылками (★ 25, [установка](https://hubmcp.ru/server/missial__travel-search-ru/))
 - [Aviasales Flight Prices](https://github.com/stufently/aviasales-mcp) — Ищет цены на авиабилеты по маршрутам, датам и бюджету (★ 10, [установка](https://hubmcp.ru/server/stufently__aviasales-mcp/))
-- [travel-search-ru-mcp](https://github.com/MissiaL/travel-search-ru-mcp) — Ищет перелёты, поезда, туры и отели с ценами и ссылками для бронирования (★ 2, [установка](https://hubmcp.ru/server/missial__travel-search-ru-mcp/))
+- [travel-search-ru-mcp](https://github.com/MissiaL/travel-search-ru-mcp) — Ищет авиабилеты, туры, отели, поезда и экскурсии с ценами и ссылками на бронирование (★ 2, [установка](https://hubmcp.ru/server/missial__travel-search-ru-mcp/))
 - [travel-mcp](https://github.com/DeMoN288/travel-mcp) — Ищет пакетные туры и авиабилеты по датам, курортам и городам вылета (★ 1, [установка](https://hubmcp.ru/server/demon288__travel-mcp/))
 - [avia-mcp](https://github.com/danyasnov/avia-mcp) — Ищет дешёвые авиабилеты, цены по дням и направления из кэша поисков (★ 0, [установка](https://hubmcp.ru/server/danyasnov__avia-mcp/))
 - [aviasales-mcp](https://github.com/afoninsergey1997-lang/aviasales-mcp) — Ищет цены на перелёты между городами и подбирает ближайшие аэропорты (★ 0, [установка](https://hubmcp.ru/server/afoninsergey1997-lang__aviasales-mcp/))
@@ -429,7 +429,7 @@
 - [hh-mcp](https://github.com/theYahia/hh-mcp) — Ищет вакансии и резюме, собирает статистику зарплат по базе вакансий (★ 11, [установка](https://hubmcp.ru/server/theyahia__hh-mcp/))
 - [hermes-recruiter](https://github.com/itpartypattaya/hermes-recruiter) — Читает вакансии, отклики и резюме и готовит черновики сообщений кандидатам (★ 2, [установка](https://hubmcp.ru/server/itpartypattaya__hermes-recruiter/))
 - [ats-mcp-server](https://github.com/Alexvozhak/ats-mcp-server) — Агрегирует вакансии из публичных API систем найма и джоб-бордов в едином формате (★ 1, [установка](https://hubmcp.ru/server/alexvozhak__ats-mcp-server/))
-- [apirufy-mcp-examples](https://github.com/kiryazb/apirufy-mcp-examples) — Объединяет 174 метода для 72 веб-источников в одном интерфейсе (★ 0, [установка](https://hubmcp.ru/server/kiryazb__apirufy-mcp-examples/))
+- [apirufy-mcp-examples](https://github.com/kiryazb/apirufy-mcp-examples) — Ищет коннекторы и читает данные из удалённого каталога (★ 0, [установка](https://hubmcp.ru/server/kiryazb__apirufy-mcp-examples/))
 - [browser-control-mcp](https://github.com/eno004731-cpu/browser-control-mcp) — Управляет вкладками Chrome и заполняет формы в существующей сессии пользователя (★ 0, [установка](https://hubmcp.ru/server/eno004731-cpu__browser-control-mcp/))
 - [careerflow-cli](https://github.com/danialyermekov/careerflow-cli) — Собирает IT-вакансии и зарплаты по рынку Казахстана и России (★ 0, [установка](https://hubmcp.ru/server/danialyermekov__careerflow-cli/))
 - [hh-mcp-pro](https://github.com/evgenygurin/hh-mcp-pro) — Ищет вакансии и работодателей, ведёт отклики, резюме и переписку пользователя (★ 0, [установка](https://hubmcp.ru/server/evgenygurin__hh-mcp-pro/))
