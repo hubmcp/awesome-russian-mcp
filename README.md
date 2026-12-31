@@ -973,7 +973,7 @@
 - [tkbk-mcp](https://github.com/tkbk-online/tkbk-mcp) — Читает заказы, остатки и отзывы из личных кабинетов торговых площадок (★ 1, [установка](https://hubmcp.ru/server/tkbk-online__tkbk-mcp/))
 - [deals-tracker](https://github.com/Faferer/deals-tracker) — Считывает цены товаров через отдельный профиль Chrome и ведёт их историю в SQLite (★ 0, [установка](https://hubmcp.ru/server/faferer__deals-tracker/))
 - [marketplace-search](https://github.com/Entwerfer/marketplace-search) — Ищет товары по фильтрам и цене на торговых площадках (★ 0, [установка](https://hubmcp.ru/server/entwerfer__marketplace-search/))
-- [marketplaces-mcp](https://github.com/whyshadx/marketplaces-mcp) — Ищет товары, читает карточки и каталоги продавцов на торговых площадках (★ 0, [установка](https://hubmcp.ru/server/whyshadx__marketplaces-mcp/))
+- [marketplaces-mcp](https://github.com/whyshadx/marketplaces-mcp) — Ищет товары и читает карточки лотов на четырёх торговых площадках (★ 0, [установка](https://hubmcp.ru/server/whyshadx__marketplaces-mcp/))
 - [mpstats-mcp](https://github.com/snsudak/mpstats-mcp) — Читает товары, категории, бренды и прогнозы из API аналитики (★ 0, [установка](https://hubmcp.ru/server/snsudak__mpstats-mcp/))
 - [peakly-marketplace-mcp](https://github.com/borners-group/peakly-marketplace-mcp) — Читает сведённые и сверенные финансовые данные магазинов Wildberries, Ozon и Яндекс Маркета через официальный read-only MCP-сервер Peakly.… (★ 0, [установка](https://hubmcp.ru/server/borners-group__peakly-marketplace-mcp/))
 - …ещё 2 — [все серверы для Яндекс Маркет](https://hubmcp.ru/mcp/yandex-market/)
@@ -1098,7 +1098,7 @@
 - [mail-ru-mcp](https://github.com/SergioMadness/mail-ru-mcp) — Отправляет письма и читает входящие через SMTP/IMAP (★ 0, [установка](https://hubmcp.ru/server/sergiomadness__mail-ru-mcp/))
 - [mail.ru-mcp](https://github.com/nik0nikoni/mail.ru-mcp) — Читает, ищет и отправляет письма, управляет папками и вложениями почтового ящика (★ 0, [установка](https://hubmcp.ru/server/nik0nikoni__mail-ru-mcp/))
 - [mailru-chatgpt-mcp](https://github.com/neeil1990/mailru-chatgpt-mcp) — Читает и отправляет письма из папки «Входящие» в чате (★ 0, [установка](https://hubmcp.ru/server/neeil1990__mailru-chatgpt-mcp/))
-- [mailru-mcp](https://github.com/Diesel-V/mailru-mcp) — Читает письма и календарь, переносит в корзину, создаёт встречи (★ 0, [установка](https://hubmcp.ru/server/diesel-v__mailru-mcp/))
+- [mailru-mcp](https://github.com/Diesel-V/mailru-mcp) — Читает письма и управляет встречами в календаре через IMAP, SMTP и CalDAV (★ 0, [установка](https://hubmcp.ru/server/diesel-v__mailru-mcp/))
 - [mailru-mcp](https://github.com/DrSeedon/mailru-mcp) — Читает, ищет и считает письма в почтовом ящике через IMAP (★ 0, [установка](https://hubmcp.ru/server/drseedon__mailru-mcp/))
 - [mailru-mcp-connector](https://github.com/vatosic/mailru-mcp-connector) — Читает папки и письма из личного почтового ящика (★ 0, [установка](https://hubmcp.ru/server/vatosic__mailru-mcp-connector/))
 - [mailru-mcp-starter-free](https://github.com/chdp07egypt/mailru-mcp-starter-free) — Читает, ищет и перемещает письма между папками по IMAP (★ 0, [установка](https://hubmcp.ru/server/chdp07egypt__mailru-mcp-starter-free/))
@@ -1165,7 +1165,7 @@
 ### [VK Teams](https://hubmcp.ru/mcp/vk-teams/)
 
 - [vkteams-mcp](https://github.com/widmo-ru/vkteams-mcp) — Читает чаты и сообщения, скачивает файлы и создаёт ссылки на звонки от имени одного человека (★ 0, [установка](https://hubmcp.ru/server/widmo-ru__vkteams-mcp/))
-- [vkteams-mcp](https://github.com/Diesel-V/vkteams-mcp) — Читает историю сообщений и отправляет файлы в личках и групповых чатах личного аккаунта (★ 0, [установка](https://hubmcp.ru/server/diesel-v__vkteams-mcp/))
+- [vkteams-mcp](https://github.com/Diesel-V/vkteams-mcp) — Читает историю чатов и личек, отправляет сообщения и файлы, отмечает чаты прочитанными (★ 0, [установка](https://hubmcp.ru/server/diesel-v__vkteams-mcp/))
 - [mcp-server-max](https://github.com/Baho73/mcp-server-max) — Отправляет и читает сообщения, управляет чатами и закрепляет важные записи (★ 0, не обновляется, [установка](https://hubmcp.ru/server/baho73__mcp-server-max/))
 
 ### [Пачка](https://hubmcp.ru/mcp/pachca/)
@@ -1379,7 +1379,7 @@
 ### [Directum](https://hubmcp.ru/mcp/directum/)
 
 - [directumrxmcp](https://github.com/Alexandrgourin/directumrxmcp) — Управляет сущностями и операциями через OData API и ищет по справке системы (★ 1, [установка](https://hubmcp.ru/server/alexandrgourin__directumrxmcp/))
-- [Directum RX](https://github.com/drxinfra/rxmcp) — Читает задания, документы и agile-доски из системы RX (★ 0, [установка](https://hubmcp.ru/server/drxinfra__rxmcp/))
+- [Directum RX](https://github.com/drxinfra/rxmcp) — Читает задания, документы и agile-доски через OData из RX (★ 0, [установка](https://hubmcp.ru/server/drxinfra__rxmcp/))
 - [rxkb](https://github.com/drxinfra/rxkb) — Public MCP server with the drxinfra.ru knowledge base for Directum RX admins: errors by log line, articles, sizing calculators, checklists.… (★ 0, [установка](https://hubmcp.ru/server/drxinfra__rxkb/))
 
 ## Как попасть в список
