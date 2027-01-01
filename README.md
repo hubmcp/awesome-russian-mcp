@@ -392,7 +392,7 @@
 ### [Яндекс Доставка](https://hubmcp.ru/mcp/yandex-delivery/)
 
 - [Yandex Delivery MCP](https://github.com/A1-x-Tech/mcp-yandex-dostavka) — Рассчитывает стоимость и оформляет отправления из AI-приложения (★ 1, [установка](https://hubmcp.ru/server/a1-x-tech__mcp-yandex-dostavka/))
-- [yandex-delivery-mcp](https://github.com/igor-sirotin/yandex-delivery-mcp) — MCP-сервер для Яндекс Доставки: оформляет доставку посылок в пункты выдачи, постаматы и на двери по России через API «доставка в другой ден… (★ 0, [установка](https://hubmcp.ru/server/igor-sirotin__yandex-delivery-mcp/))
+- [yandex-delivery-mcp](https://github.com/igor-sirotin/yandex-delivery-mcp) — Оформляет отправки посылок в пункты выдачи, постаматы и на двери (★ 0, [установка](https://hubmcp.ru/server/igor-sirotin__yandex-delivery-mcp/))
 - [-yandex-delivery-mcp](https://github.com/aryazansev/-yandex-delivery-mcp) — Рассчитывает стоимость, создаёт и отслеживает заявки, показывает курьера и тарифы (★ 0, не обновляется, [установка](https://hubmcp.ru/server/aryazansev__-yandex-delivery-mcp/))
 
 ### [ПЭК](https://hubmcp.ru/mcp/pecom/)
@@ -978,7 +978,7 @@
 - [marketplace-search](https://github.com/Entwerfer/marketplace-search) — Ищет товары по фильтрам и цене на торговых площадках (★ 0, [установка](https://hubmcp.ru/server/entwerfer__marketplace-search/))
 - [marketplaces-mcp](https://github.com/whyshadx/marketplaces-mcp) — Ищет товары и читает карточки лотов на четырёх торговых площадках (★ 0, [установка](https://hubmcp.ru/server/whyshadx__marketplaces-mcp/))
 - [mpstats-mcp](https://github.com/snsudak/mpstats-mcp) — Читает товары, категории, бренды и прогнозы из API аналитики (★ 0, [установка](https://hubmcp.ru/server/snsudak__mpstats-mcp/))
-- [peakly-marketplace-mcp](https://github.com/borners-group/peakly-marketplace-mcp) — Читает сведённые и сверенные финансовые данные магазинов Wildberries, Ozon и Яндекс Маркета через официальный read-only MCP-сервер Peakly.… (★ 0, [установка](https://hubmcp.ru/server/borners-group__peakly-marketplace-mcp/))
+- [peakly-marketplace-mcp](https://github.com/borners-group/peakly-marketplace-mcp) — Считает P&L, юнит-экономику и ABC по кабинетам (★ 0, [установка](https://hubmcp.ru/server/borners-group__peakly-marketplace-mcp/))
 - …ещё 2 — [все серверы для Яндекс Маркет](https://hubmcp.ru/mcp/yandex-market/)
 
 ### [AliExpress Россия](https://hubmcp.ru/mcp/aliexpress-ru/)
