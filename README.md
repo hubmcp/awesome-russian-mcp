@@ -227,7 +227,7 @@
 
 - [kad-arbitr-mcp](https://github.com/hoaphatdz1403-hub/kad-arbitr-mcp) — Запускает изолированный WebKit и скачивает публичные PDF по номеру дела на macOS (★ 0, [установка](https://hubmcp.ru/server/hoaphatdz1403-hub__kad-arbitr-mcp/))
 - [sverkadel-claude-plugin](https://github.com/bemuzir-maker/sverkadel-claude-plugin) — Проверяет ссылки на судебную практику в документах: есть ли дело, совпадают ли суд и дата (★ 0, [установка](https://hubmcp.ru/server/bemuzir-maker__sverkadel-claude-plugin/))
-- [ru-legal](https://github.com/AlsKozlov/ru-legal) — Читает судебные дела и проверяет контрагентов в госреестрах (★ 48, не обновляется, [установка](https://hubmcp.ru/server/alskozlov__ru-legal/))
+- [ru-legal](https://github.com/AlsKozlov/ru-legal) — Читает судебные дела (★ 48, не обновляется, [установка](https://hubmcp.ru/server/alskozlov__ru-legal/))
 
 ### [DaData](https://hubmcp.ru/mcp/dadata/)
 
@@ -458,7 +458,7 @@
 ### [Яндекс Трекер](https://hubmcp.ru/mcp/yandex-tracker/)
 
 - [Яндекс Трекер MCP](https://hubmcp.ru/server/yandex-tracker__yandex-tracker-mcp/) · **официальный** — Ищет, создаёт и меняет задачи, ведёт спринты, проекты и цели ([установка](https://hubmcp.ru/server/yandex-tracker__yandex-tracker-mcp/))
-- [yandex-tracker-mcp](https://github.com/aikts/yandex-tracker-mcp) — Читает и изменяет задачи, очереди, цели, доски и спринты, управляет вложениями и комментариями (★ 128, [установка](https://hubmcp.ru/server/aikts__yandex-tracker-mcp/))
+- [yandex-tracker-mcp](https://github.com/aikts/yandex-tracker-mcp) — Читает и изменяет задачи и цели, читает очереди, доски и спринты, управляет вложениями и комментариями (★ 128, [установка](https://hubmcp.ru/server/aikts__yandex-tracker-mcp/))
 - [yandex-mcp](https://github.com/n-r-w/yandex-mcp) — Читает задачи, страницы и вложения из рабочего пространства (★ 14, [установка](https://hubmcp.ru/server/n-r-w__yandex-mcp/))
 - [ya360-mcp](https://github.com/cyxar4uk/ya360-mcp) — Читает и меняет задачи, письма и события из учётной записи пользователя (★ 8, [установка](https://hubmcp.ru/server/cyxar4uk__ya360-mcp/))
 - [ycli](https://github.com/bim-ba/ycli) — Управляет графиками, коллекциями и облачными окружениями (★ 5, [установка](https://hubmcp.ru/server/bim-ba__ycli/))
@@ -925,7 +925,7 @@
 - [mcp-avito](https://github.com/Ascard/mcp-avito) — Собирает данные об объявлениях с торговой площадки (★ 72, [установка](https://hubmcp.ru/server/ascard__mcp-avito/))
 - [avito-mcp](https://github.com/elchin92/avito-mcp) — Читает чаты и статистику, готовит черновики ответов, управляет объявлениями и заказами (★ 37, [установка](https://hubmcp.ru/server/elchin92__avito-mcp/))
 - [direct-mcp-ai-project](https://github.com/awaik/direct-mcp-ai-project) — Читает кампании и статистику из подключённых площадок в LidFly (★ 20, [установка](https://hubmcp.ru/server/awaik__direct-mcp-ai-project/))
-- [avito-sdk](https://github.com/eminsk/avito-sdk) — Ищет объявления и собирает карточки товаров с историей изменения цен (★ 16, [установка](https://hubmcp.ru/server/eminsk__avito-sdk/))
+- [avito-sdk](https://github.com/eminsk/avito-sdk) — Ищет объявления и собирает карточки товаров (★ 16, [установка](https://hubmcp.ru/server/eminsk__avito-sdk/))
 - [avito-mcp](https://github.com/ermizin/avito-mcp) — Управляет браузером для поиска и разбора объявлений, чтения кабинета и правки форм (★ 14, [установка](https://hubmcp.ru/server/ermizin__avito-mcp/))
 - [avito-mcp-plugin](https://github.com/evgenygurin/avito-mcp-plugin) — Собирает новые и подешевевшие объявления из каталога (★ 10, [установка](https://hubmcp.ru/server/evgenygurin__avito-mcp-plugin/))
 - [avito-mcp-server](https://github.com/foorsee/avito-mcp-server) — Ищет объявления, получает карточки товаров и ведёт переписку в чатах (★ 9, [установка](https://hubmcp.ru/server/foorsee__avito-mcp-server/))
@@ -1287,7 +1287,7 @@
 ### [Selectel](https://hubmcp.ru/mcp/selectel/)
 
 - [cloud-mcp](https://github.com/AVert/cloud-mcp) — Ищет и вызывает операции облачных API за одним discovery-интерфейсом (★ 8, [установка](https://hubmcp.ru/server/avert__cloud-mcp/))
-- [selectel-mcp](https://github.com/notequal21/selectel-mcp) — Управляет инфраструктурой и биллингом из AI-клиентов через локальный процесс (★ 0, [установка](https://hubmcp.ru/server/notequal21__selectel-mcp/))
+- [selectel-mcp](https://github.com/notequal21/selectel-mcp) — Управляет VPS, плавающими IP, дисками и DNS-записями из AI-агентов (★ 0, [установка](https://hubmcp.ru/server/notequal21__selectel-mcp/))
 - [selectel-s3-mcp-ai-cli](https://github.com/stufently/selectel-s3-mcp-ai-cli) — Читает объекты S3-хранилища, настраивает бакеты и восстанавливает бэкапы (★ 0, [установка](https://hubmcp.ru/server/stufently__selectel-s3-mcp-ai-cli/))
 - [selectel-mcp](https://github.com/a-slvn/selectel-mcp) — Управляет облачными инстансами и S3-бакетами через OpenStack API (★ 1, не обновляется, [установка](https://hubmcp.ru/server/a-slvn__selectel-mcp/))
 - [mcp_selectel_billing](https://github.com/EduardGuselnikov/mcp_selectel_billing) — Получает балансы и отчёты по проектам из API (★ 0, не обновляется, [установка](https://hubmcp.ru/server/eduardguselnikov__mcp_selectel_billing/))
@@ -1382,7 +1382,7 @@
 
 - [directumrxmcp](https://github.com/Alexandrgourin/directumrxmcp) — Управляет сущностями и операциями через OData API и ищет по справке системы (★ 1, [установка](https://hubmcp.ru/server/alexandrgourin__directumrxmcp/))
 - [Directum RX](https://github.com/drxinfra/rxmcp) — Читает задания, документы и agile-доски через OData из RX (★ 0, [установка](https://hubmcp.ru/server/drxinfra__rxmcp/))
-- [rxkb](https://github.com/drxinfra/rxkb) — Public MCP server with the drxinfra.ru knowledge base for Directum RX admins: errors by log line, articles, sizing calculators, checklists.… (★ 0, [установка](https://hubmcp.ru/server/drxinfra__rxkb/))
+- [rxkb](https://github.com/drxinfra/rxkb) — Ищет ошибки и статьи по строкам логов, считает сайзинг и отдаёт версии из базы знаний drxinfra.ru (★ 0, [установка](https://hubmcp.ru/server/drxinfra__rxkb/))
 
 ## Как попасть в список
 
