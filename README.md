@@ -2,7 +2,7 @@
 
 Список MCP-серверов для российских сервисов: 1С, Ozon, Битрикс24, Tilda и других. Собран автоматически из GitHub и официального реестра MCP, полная версия с командами установки и конфигами — на [hubmcp.ru](https://hubmcp.ru).
 
-Данные на 2027-01-01: 1658 серверов для 186 сервисов, официальных — 85. Серверы в архиве и без описания возможностей не включены.
+Данные на 2027-01-01: 1662 сервера для 189 сервисов, официальных — 86. Серверы в архиве и без описания возможностей не включены.
 
 ## Категории
 
@@ -227,7 +227,7 @@
 
 - [kad-arbitr-mcp](https://github.com/hoaphatdz1403-hub/kad-arbitr-mcp) — Запускает изолированный WebKit и скачивает публичные PDF по номеру дела на macOS (★ 0, [установка](https://hubmcp.ru/server/hoaphatdz1403-hub__kad-arbitr-mcp/))
 - [sverkadel-claude-plugin](https://github.com/bemuzir-maker/sverkadel-claude-plugin) — Проверяет ссылки на судебную практику в документах: есть ли дело, совпадают ли суд и дата (★ 0, [установка](https://hubmcp.ru/server/bemuzir-maker__sverkadel-claude-plugin/))
-- [ru-legal](https://github.com/AlsKozlov/ru-legal) — Читает судебные дела и проверяет контрагентов в госреестрах (★ 48, не обновляется, [установка](https://hubmcp.ru/server/alskozlov__ru-legal/))
+- [ru-legal](https://github.com/AlsKozlov/ru-legal) — Читает данные о делах, банкротствах, объектах и закупках из госреестров РФ (★ 48, не обновляется, [установка](https://hubmcp.ru/server/alskozlov__ru-legal/))
 
 ### [DaData](https://hubmcp.ru/mcp/dadata/)
 
@@ -243,7 +243,7 @@
 - [chestnyznak-mcp](https://github.com/theYahia/chestnyznak-mcp) — Проверяет подлинность и статус кодов маркировки товаров в системе ЦРПТ (★ 9, [установка](https://hubmcp.ru/server/theyahia__chestnyznak-mcp/))
 - [chestny-znak-mcp-ru](https://github.com/ilyautov/chestny-znak-mcp-ru) — Показывает коды маркировки и заказы на эмиссию в ГИС МТ (★ 6, [установка](https://hubmcp.ru/server/ilyautov__chestny-znak-mcp-ru/))
 - [business-mcp-ru](https://github.com/ilyautov/business-mcp-ru) — Ведёт каталог методов четырёх российских деловых API и вызывает их по запросу (★ 2, [установка](https://hubmcp.ru/server/ilyautov__business-mcp-ru/))
-- [neuroseti-mcp](https://github.com/vitaliyino/neuroseti-mcp) — Ищет открытые государственные данные РФ и сравнивает языковые модели в одном интерфейсе (★ 0, [установка](https://hubmcp.ru/server/vitaliyino__neuroseti-mcp/))
+- [neuroseti-mcp](https://github.com/vitaliyino/neuroseti-mcp) — Проверяет контрагентов по ИНН и маршрутизирует запросы к 94 моделям LLM (★ 0, [установка](https://hubmcp.ru/server/vitaliyino__neuroseti-mcp/))
 
 ### [Госуслуги](https://hubmcp.ru/mcp/gosuslugi/)
 
@@ -347,6 +347,18 @@
 ### [BINDX](https://hubmcp.ru/mcp/bindx/)
 
 - [BINDX — Russian B2B Companies, People & Founders](https://hubmcp.ru/server/ai-bindx__mcp/) · **официальный** — Ищет компании по товару, региону и выручке, проверяет их по ИНН ([установка](https://hubmcp.ru/server/ai-bindx__mcp/))
+
+### [Роспатент (ФИПС)](https://hubmcp.ru/mcp/rospatent/)
+
+- [mcp-trademarks](https://github.com/atomno-mcp/mcp-trademarks) — Показывает карточку и статус товарного знака по номеру свидетельства (★ 0, [установка](https://hubmcp.ru/server/atomno-mcp__mcp-trademarks/))
+- [neuroseti-mcp](https://github.com/vitaliyino/neuroseti-mcp) — Проверяет контрагентов по ИНН и маршрутизирует запросы к 94 моделям LLM (★ 0, [установка](https://hubmcp.ru/server/vitaliyino__neuroseti-mcp/))
+- [ru-legal](https://github.com/AlsKozlov/ru-legal) — Читает данные о делах, банкротствах, объектах и закупках из госреестров РФ (★ 48, не обновляется, [установка](https://hubmcp.ru/server/alskozlov__ru-legal/))
+
+### [ГРЛС (реестр лекарств)](https://hubmcp.ru/mcp/grls/)
+
+- [Calculation_medication_course_AI](https://github.com/smirnov-code/Calculation_medication_course_AI) — Скачивает PDF-инструкции к препаратам и определяет их названия по строкам из чеков (★ 0, [установка](https://hubmcp.ru/server/smirnov-code__calculation_medication_course_ai/))
+- [mcp-pharma](https://github.com/atomno-mcp/mcp-pharma) — Ищет лекарства в ГРЛС, предельные цены ЖНВЛП и письма о сериях (★ 0, [установка](https://hubmcp.ru/server/atomno-mcp__mcp-pharma/))
+- [neuroseti-mcp](https://github.com/vitaliyino/neuroseti-mcp) — Проверяет контрагентов по ИНН и маршрутизирует запросы к 94 моделям LLM (★ 0, [установка](https://hubmcp.ru/server/vitaliyino__neuroseti-mcp/))
 
 ## Доставка, карты и путешествия
 
@@ -882,6 +894,10 @@
 ### [SmmBox](https://hubmcp.ru/mcp/smmbox/)
 
 - [SmmBox MCP](https://hubmcp.ru/server/smmbox__smmbox-mcp/) · **официальный** — Ставит посты в очередь SmmBox, двигает даты и находит свободные слоты ([установка](https://hubmcp.ru/server/smmbox__smmbox-mcp/))
+
+### [detail.web](https://hubmcp.ru/mcp/detail-web/)
+
+- [mcp-seo-audit](https://github.com/atomno-mcp/mcp-seo-audit) · **официальный** — Проверяет техническое SEO страницы, robots.txt и sitemap, ставит оценку (★ 1, [установка](https://hubmcp.ru/server/atomno-mcp__mcp-seo-audit/))
 
 ## Маркетплейсы и торговля
 
