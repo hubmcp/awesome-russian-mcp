@@ -227,7 +227,7 @@
 
 - [kad-arbitr-mcp](https://github.com/hoaphatdz1403-hub/kad-arbitr-mcp) — Запускает изолированный WebKit и скачивает публичные PDF по номеру дела на macOS (★ 0, [установка](https://hubmcp.ru/server/hoaphatdz1403-hub__kad-arbitr-mcp/))
 - [sverkadel-claude-plugin](https://github.com/bemuzir-maker/sverkadel-claude-plugin) — Проверяет ссылки на судебную практику в документах: есть ли дело, совпадают ли суд и дата (★ 0, [установка](https://hubmcp.ru/server/bemuzir-maker__sverkadel-claude-plugin/))
-- [ru-legal](https://github.com/AlsKozlov/ru-legal) — Читает судебные дела (★ 48, не обновляется, [установка](https://hubmcp.ru/server/alskozlov__ru-legal/))
+- [ru-legal](https://github.com/AlsKozlov/ru-legal) — Читает судебные дела и проверяет контрагентов в госреестрах (★ 48, не обновляется, [установка](https://hubmcp.ru/server/alskozlov__ru-legal/))
 
 ### [DaData](https://hubmcp.ru/mcp/dadata/)
 
@@ -241,7 +241,7 @@
 ### [Честный знак](https://hubmcp.ru/mcp/chestny-znak/)
 
 - [chestnyznak-mcp](https://github.com/theYahia/chestnyznak-mcp) — Проверяет подлинность и статус кодов маркировки товаров в системе ЦРПТ (★ 9, [установка](https://hubmcp.ru/server/theyahia__chestnyznak-mcp/))
-- [chestny-znak-mcp-ru](https://github.com/ilyautov/chestny-znak-mcp-ru) — Показывает коды маркировки, заказы на эмиссию и отчёты в ГИС МТ (★ 6, [установка](https://hubmcp.ru/server/ilyautov__chestny-znak-mcp-ru/))
+- [chestny-znak-mcp-ru](https://github.com/ilyautov/chestny-znak-mcp-ru) — Показывает коды маркировки и заказы на эмиссию в ГИС МТ (★ 6, [установка](https://hubmcp.ru/server/ilyautov__chestny-znak-mcp-ru/))
 - [business-mcp-ru](https://github.com/ilyautov/business-mcp-ru) — Ведёт каталог методов четырёх российских деловых API и вызывает их по запросу (★ 2, [установка](https://hubmcp.ru/server/ilyautov__business-mcp-ru/))
 - [neuroseti-mcp](https://github.com/vitaliyino/neuroseti-mcp) — Ищет открытые государственные данные РФ и сравнивает языковые модели в одном интерфейсе (★ 0, [установка](https://hubmcp.ru/server/vitaliyino__neuroseti-mcp/))
 
