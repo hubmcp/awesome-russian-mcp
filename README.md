@@ -56,7 +56,7 @@
 - [machine-bridge](https://github.com/kurzemnek/machine-bridge) — Выполняет ограниченные запросы SELECT к опубликованному слепку SQLite (★ 0, [установка](https://hubmcp.ru/server/kurzemnek__machine-bridge/))
 - [mcp-plugin](https://github.com/simla-tech/mcp-plugin) — Запрашивает подтверждение перед изменением данных в CRM (★ 0, [установка](https://hubmcp.ru/server/simla-tech__mcp-plugin/))
 - [retailcrm-mcp](https://github.com/veterinar/retailcrm-mcp) — Управляет заказами, клиентами и товарами через API v5 (★ 0, [установка](https://hubmcp.ru/server/veterinar__retailcrm-mcp/))
-- [retailcrm-mcp](https://github.com/aryazansev/retailcrm-mcp) — Читает и изменяет заказы, клиентов и товары в CRM-системе (★ 1, не обновляется, [установка](https://hubmcp.ru/server/aryazansev__retailcrm-mcp/))
+- [retailcrm-mcp](https://github.com/aryazansev/retailcrm-mcp) — Читает и изменяет заказы и клиентов, читает товары в CRM-системе (★ 1, не обновляется, [установка](https://hubmcp.ru/server/aryazansev__retailcrm-mcp/))
 
 ### [Мегаплан](https://hubmcp.ru/mcp/megaplan/)
 
@@ -270,7 +270,7 @@
 - [apirufy-mcp-examples](https://github.com/kiryazb/apirufy-mcp-examples) — Ищет коннекторы и читает данные из удалённого каталога (★ 0, [установка](https://hubmcp.ru/server/kiryazb__apirufy-mcp-examples/))
 - [Cbr Ru](https://github.com/pipeworx-io/mcp-cbr-ru) — Читает ключевую ставку и курсы валют к рублю на дату или диапазон дат (★ 0, [установка](https://hubmcp.ru/server/pipeworx-io__mcp-cbr-ru/))
 - [cbr-currency-rate](https://github.com/tordagaz-ops/cbr-currency-rate) — Читает официальные курсы валют из публичных XML-потоков без ключа (★ 0, [установка](https://hubmcp.ru/server/tordagaz-ops__cbr-currency-rate/))
-- [cbr-mcp](https://github.com/aborisov-pro/cbr-mcp) — Читает новости, курсы валют, цены металлов и ставки из RSS-каналов и XML-таблиц (★ 0, [установка](https://hubmcp.ru/server/aborisov-pro__cbr-mcp/))
+- [cbr-mcp](https://github.com/aborisov-pro/cbr-mcp) — Читает новости, курсы валют и ставки из открытых лент и таблиц (★ 0, [установка](https://hubmcp.ru/server/aborisov-pro__cbr-mcp/))
 - [cbr-mcp](https://github.com/mrfentmen/cbr-mcp) — Читает ежедневные курсы валют из официального источника ([установка](https://hubmcp.ru/server/mrfentmen__cbr-mcp/))
 - …ещё 6 — [все серверы для Банк России (ЦБ РФ)](https://hubmcp.ru/mcp/cbr/)
 
